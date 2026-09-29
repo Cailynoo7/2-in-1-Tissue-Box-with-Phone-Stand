@@ -1,0 +1,10 @@
+cheek_spacing=param("cheek_spacing",57.0)
+cheek_width=param("cheek_width",19.0)
+cheek_height=param("cheek_height",13.0)
+cheek_z=param("cheek_z",48.0)
+cheek_relief=param("cheek_relief",0.45)
+c1=Pos(-cheek_spacing/2,-52.5,cheek_z)*Rot(90,0,0)*extrude(Ellipse(cheek_width/2,cheek_height/2),amount=cheek_relief)
+c2=Pos(cheek_spacing/2,-52.5,cheek_z)*Rot(90,0,0)*extrude(Ellipse(cheek_width/2,cheek_height/2),amount=cheek_relief)
+cheeks=c1+c2
+cheeks.color=Color(0.97,0.58,0.68)
+publish("cheeks",cheeks,"Pink cheeks",material="pla")

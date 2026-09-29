@@ -1,0 +1,12 @@
+{
+  "units": "mm",
+  "body_envelope": {"width": 170, "depth": 105, "height_including_top_ball": 105, "source": "reference photo 4; projecting limbs excluded"},
+  "coordinate_system": "x width; y depth, front at negative y; z up",
+  "tissue_pack_max": {"width": 155, "depth": 90, "height": 65, "source": "first-version default"},
+  "shell_wall": {"nominal": 2.4, "source": "first-version default"},
+  "tray_wall": {"nominal": 2.4, "source": "first-version default"},
+  "lid_tray_clearance_per_side": {"nominal": 0.3, "source": "first-version default"},
+  "arm_pivots": {"count": 2, "axis": "x", "source": "user request"},
+  "leg_pivots": {"count": 2, "axis": "y", "source": "user request"},
+  "electrical": {"boards": [], "ports": [], "wires": []}
+}

@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "units": "mm",
+  "coordinateFrame": "replicator-world-z-up",
+  "targets": [
+    {
+      "id": "shell",
+      "label": "shell",
+      "cells": [
+        {
+          "id": "shell",
+          "target": "shell",
+          "order": 0,
+          "path": "design/cute_tissue_box/source/parts/shell/000-shell.py",
+          "sha256": "ebf4a86651435c6657630c624f71f9d6f8dd19e4723ffcb8fc4e01fbe8cc33d8"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "tray",
+      "label": "tray",
+      "cells": [
+        {
+          "id": "tray",
+          "target": "tray",
+          "order": 0,
+          "path": "design/cute_tissue_box/source/parts/tray/000-tray.py",
+          "sha256": "5688c4c99a73a8b2caca56b494a2d09ff0f217bc09bf43c36cfd47cfba437fe8"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "left_arm",
+      "label": "left_arm",
+      "cells": [
+        {
+          "id": "left_arm",
+          "target": "left_arm",
+          "order": 0,
+          "path": "design/cute_tissue_box/source/parts/left_arm/000-left_arm.py",
+          "sha256": "b987173a8e3dceed236b9790317fca127802cf4ae90562816cd356fc56566c33"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "right_arm",
+      "label": "right_arm",
+      "cells": [
+        {
+          "id": "right_arm",
+          "target": "right_arm",
+          "order": 0,
+          "path": "design/cute_tissue_box/source/parts/right_arm/000-right_arm.py",
+          "sha256": "94733a61cda954b4ba0e2323954af1fe91d269163433b6075c6110aa423ebf4e"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "left_leg",
+      "label": "left_leg",
+      "cells": [
+        {
+          "id": "left_leg",
+          "target": "left_leg",
+          "order": 0,
+          "path": "design/cute_tissue_box/source/parts/left_leg/000-left_leg.py",
+          "sha256": "456d0f8975dad9ceb52565e1df216971c5f4600bdd4c2ad9f4fc68ca5d500d0c"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "right_leg",
+      "label": "right_leg",
+      "cells": [
+        {
+          "id": "right_leg",
+          "target": "right_leg",
+          "order": 0,
+          "path": "design/cute_tissue_box/source/parts/right_leg/000-right_leg.py",
+          "sha256": "b7b8fb6c38b7c4f6e482df74ec8fdf9369ff000140d904b7538bc849829c12d8"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "face",
+      "label": "face",
+      "cells": [
+        {
+          "id": "face",
+          "target": "face",
+          "order": 0,
+          "path": "design/cute_tissue_box/source/parts/face/000-face.py",
+          "sha256": "cf6b83be1c55f1310c3e7d4da4ac9176a685268f9863ca4755689f4ff8bc8ccb"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "cheeks",
+      "label": "cheeks",
+      "cells": [
+        {
+          "id": "cheeks",
+          "target": "cheeks",
+          "order": 0,
+          "path": "design/cute_tissue_box/source/parts/cheeks/000-cheeks.py",
+          "sha256": "ab09790f68a0896d53f2eadbb4664287d559c921a4657567f5b2e27624d18ccd"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "highlights",
+      "label": "highlights",
+      "cells": [
+        {
+          "id": "highlights",
+          "target": "highlights",
+          "order": 0,
+          "path": "design/cute_tissue_box/source/parts/highlights/000-highlights.py",
+          "sha256": "043d928e922f418851468d39691be9a5f0129f608dc08abe5bfc79c469f7550c"
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "objects": [
+    {
+      "id": "shell",
+      "target": "shell",
+      "label": "Cream shell",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "e645e204d8695131be9c40d02b89c731114f2deb2967f0bf2896e53d64a1a11c",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "tray",
+      "target": "tray",
+      "label": "Pink tray",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "93b777063a6353acdbc10ef1974547eb784e2ae8e70442496c01575fbb8e34c0",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "left_arm",
+      "target": "left_arm",
+      "label": "Left ball arm",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "9925471b60678dc6b4eb29ea30ad37086cd7c2f3be053d0274f29bbc7086899d",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "right_arm",
+      "target": "right_arm",
+      "label": "Right ball arm",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "0ffcf23acea568293265492bd6513e00ec45ad203c85f7ea2d2f7b20a1e0cde2",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "left_leg",
+      "target": "left_leg",
+      "label": "Left phone shoe",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "282ecfba8f6b4f9647191739231f6ad1efe619eb44e29629a4201f03079e77df",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "right_leg",
+      "target": "right_leg",
+      "label": "Right phone shoe",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "8694f00de47af668b74019cd066d7560e23a112e0b09fe3d151f8f52ca3d90e9",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "face_black",
+      "target": "face",
+      "label": "Eyes and smile",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "73a582e97f19dcd23be8b7cbc170d0b08f7f22f787eb36ca9a64f58bc72ddccc",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "cheeks",
+      "target": "cheeks",
+      "label": "Pink cheeks",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "ff6d08a6daed766a1d1155d4a3d6b56e3dbc4f02d04847e3e8a333768d609ddb",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "eye_highlights",
+      "target": "highlights",
+      "label": "Eye highlights",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "cdf34b7ae0b866b7f360a95f649d2c51131bcb6139233d676771c7fc707c13d4",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [],
+  "fits": [],
+  "updatedAt": "2026-09-29T14:07:59.394Z",
+  "parameters": {
+    "shell": {
+      "shell_width": 170,
+      "shell_depth": 105,
+      "shell_height": 82,
+      "shell_bottom": 23,
+      "shell_wall": 2.4,
+      "shell_corner_radius": 19,
+      "shell_roof_radius": 16,
+      "shell_roof_thickness": 10,
+      "slot_length": 74,
+      "slot_width": 9,
+      "slot_y": 5,
+      "arm_socket_diameter": 7,
+      "arm_socket_z": 54,
+      "top_ball_diameter": 15,
+      "top_ball_x": 56,
+      "top_ball_y": 24
+    },
+    "tray": {
+      "tray_width": 170,
+      "tray_depth": 105,
+      "tray_height": 23,
+      "tray_wall": 2.4,
+      "tray_corner_radius": 19,
+      "tray_floor": 2.8,
+      "leg_socket_diameter": 7,
+      "leg_socket_spacing": 88,
+      "leg_socket_z": 13,
+      "tray_lip_height": 7,
+      "tray_lip_clearance": 0.3
+    },
+    "left_arm": {
+      "left_arm_length": 27,
+      "left_arm_diameter": 7.4,
+      "left_arm_ball_diameter": 17,
+      "left_arm_pivot_diameter": 6.4,
+      "left_arm_flange_diameter": 12,
+      "left_arm_drop": 8,
+      "left_arm_z": 54
+    },
+    "right_arm": {
+      "right_arm_length": 27,
+      "right_arm_diameter": 7.4,
+      "right_arm_ball_diameter": 17,
+      "right_arm_pivot_diameter": 6.4,
+      "right_arm_flange_diameter": 12,
+      "right_arm_drop": 8,
+      "right_arm_z": 54
+    },
+    "left_leg": {
+      "left_leg_x": -44,
+      "left_leg_pivot_diameter": 6.4,
+      "left_leg_stem_diameter": 9,
+      "left_leg_extension": 19,
+      "left_leg_shoe_width": 29,
+      "left_leg_shoe_height": 40,
+      "left_leg_shoe_thickness": 6,
+      "left_leg_shoe_z": 20
+    },
+    "right_leg": {
+      "right_leg_x": 44,
+      "right_leg_pivot_diameter": 6.4,
+      "right_leg_stem_diameter": 9,
+      "right_leg_extension": 19,
+      "right_leg_shoe_width": 29,
+      "right_leg_shoe_height": 40,
+      "right_leg_shoe_thickness": 6,
+      "right_leg_shoe_z": 20
+    },
+    "face": {
+      "face_eye_spacing": 33,
+      "face_eye_diameter": 8.8,
+      "face_eye_z": 60,
+      "face_mouth_width": 11,
+      "face_mouth_z": 46,
+      "face_mouth_stroke": 2,
+      "face_relief": 0.65
+    },
+    "cheeks": {
+      "cheek_spacing": 57,
+      "cheek_width": 19,
+      "cheek_height": 13,
+      "cheek_z": 48,
+      "cheek_relief": 0.45
+    },
+    "highlights": {
+      "highlight_diameter": 2.4,
+      "highlight_z": 61.3,
+      "highlight_offset": 14.8,
+      "highlight_relief": 0.3
+    }
+  }
+}

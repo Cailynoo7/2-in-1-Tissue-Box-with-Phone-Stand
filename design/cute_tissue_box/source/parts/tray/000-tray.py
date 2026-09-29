@@ -1,0 +1,26 @@
+tray_width=param("tray_width",170.0)
+tray_depth=param("tray_depth",105.0)
+tray_height=param("tray_height",23.0)
+tray_wall=param("tray_wall",2.4)
+tray_corner_radius=param("tray_corner_radius",19.0)
+tray_floor=param("tray_floor",2.8)
+leg_socket_diameter=param("leg_socket_diameter",7.0)
+leg_socket_spacing=param("leg_socket_spacing",88.0)
+leg_socket_z=param("leg_socket_z",13.0)
+tray_lip_height=param("tray_lip_height",7.0)
+tray_lip_clearance=param("tray_lip_clearance",0.3)
+outer=extrude(RectangleRounded(tray_width,tray_depth,tray_corner_radius),amount=tray_height)
+inner=Pos(0,0,tray_floor)*extrude(RectangleRounded(tray_width-2*tray_wall,tray_depth-2*tray_wall,tray_corner_radius-tray_wall),amount=tray_height+1)
+tray=outer-inner
+lip_outer_w=tray_width-2*tray_wall-2*tray_lip_clearance
+lip_outer_d=tray_depth-2*tray_wall-2*tray_lip_clearance
+lip_inner_w=lip_outer_w-2*tray_wall
+lip_inner_d=lip_outer_d-2*tray_wall
+flange=Pos(0,0,tray_height-2)*extrude(RectangleRounded(tray_width,tray_depth,tray_corner_radius)-RectangleRounded(lip_inner_w,lip_inner_d,tray_corner_radius-2*tray_wall-tray_lip_clearance),amount=2)
+lip=Pos(0,0,tray_height)*extrude(RectangleRounded(lip_outer_w,lip_outer_d,tray_corner_radius-tray_wall-tray_lip_clearance)-RectangleRounded(lip_inner_w,lip_inner_d,tray_corner_radius-2*tray_wall-tray_lip_clearance),amount=tray_lip_height)
+tray=tray+flange+lip
+for x in (-leg_socket_spacing/2,leg_socket_spacing/2):
+    bore=Pos(x,-tray_depth/2+tray_wall/2,leg_socket_z)*Rot(90,0,0)*Cylinder(leg_socket_diameter/2,tray_wall+3)
+    tray=tray-bore
+tray.color=Color(0.94,0.73,0.76)
+publish("tray",tray,"Pink tray",material="pla")
