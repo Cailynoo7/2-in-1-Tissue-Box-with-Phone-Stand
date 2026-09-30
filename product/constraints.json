@@ -6,7 +6,7 @@
   "shell_wall": {"nominal": 2.4, "source": "first-version default"},
   "tray_wall": {"nominal": 2.4, "source": "first-version default"},
   "lid_tray_clearance_per_side": {"nominal": 0.3, "source": "first-version default"},
-  "arm_pivots": {"count": 2, "axis": "x", "source": "user request"},
+  "arm_pivots": {"count": 2, "axis": "x", "socket_diameter": 7.0, "shaft_diameter": 6.4, "bearing_length": 4.8, "axial_flange_gap": 0.25, "retention": "PETG C-clips in shaft grooves, installed from inside the removable cover", "source": "user request; first-version fit dimensions"},
   "leg_pivots": {"count": 2, "axis": "y", "source": "user request"},
   "electrical": {"boards": [], "ports": [], "wires": []}
 }

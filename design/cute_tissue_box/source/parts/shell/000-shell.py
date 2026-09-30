@@ -11,6 +11,8 @@ slot_width=param("slot_width",18.0)
 slot_y=param("slot_y",0.0)
 arm_socket_diameter=param("arm_socket_diameter",7.0)
 arm_socket_z=param("arm_socket_z",54.0)
+arm_bearing_diameter=param("arm_bearing_diameter",14.0)
+arm_bearing_depth=param("arm_bearing_depth",2.4)
 top_ball_diameter=param("top_ball_diameter",15.0)
 top_ball_x=param("top_ball_x",52.0)
 top_ball_y=param("top_ball_y",18.0)
@@ -22,7 +24,9 @@ shell=outer-cavity
 slot=Pos(0,slot_y,shell_bottom+shell_height-shell_roof_thickness-1)*extrude(SlotOverall(slot_length,slot_width),amount=shell_roof_thickness+3)
 shell=shell-slot
 for side in (-1,1):
-    bore=Pos(side*(shell_width/2-shell_wall/2),0,arm_socket_z)*Rot(0,90,0)*Cylinder(arm_socket_diameter/2,shell_wall+3)
+    bearing=Pos(side*(shell_width/2-shell_wall-arm_bearing_depth/2),0,arm_socket_z)*Rot(0,90,0)*Cylinder(arm_bearing_diameter/2,arm_bearing_depth)
+    shell=shell+bearing
+    bore=Pos(side*(shell_width/2-(shell_wall+arm_bearing_depth)/2),0,arm_socket_z)*Rot(0,90,0)*Cylinder(arm_socket_diameter/2,shell_wall+arm_bearing_depth+2)
     shell=shell-bore
 bobble=Pos(top_ball_x,top_ball_y,shell_bottom+shell_height+top_ball_diameter/2-5)*Sphere(top_ball_diameter/2)
 shell=shell+bobble

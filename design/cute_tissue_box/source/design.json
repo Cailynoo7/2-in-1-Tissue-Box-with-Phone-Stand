@@ -12,7 +12,7 @@
           "target": "shell",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/shell/000-shell.py",
-          "sha256": "36e8d7d0274446fddbd50a9d62bd10da50e6384841d1c3557c5ca9afe78eb96b"
+          "sha256": "0325d32140351172e5d497e2dad1a8ed0f796f35d55b3f13d0bec0749586082c"
         }
       ],
       "dependencies": []
@@ -40,7 +40,7 @@
           "target": "left_arm",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/left_arm/000-left_arm.py",
-          "sha256": "e6b36ed6862dc4b6c1abdc77ff78045ac6505d33cd93be50f2728c61f6d6a0c2"
+          "sha256": "e755f96e50fcc2a4c4f550a799f5d92595e104697c3ee002b1ef4b6168bc0ad8"
         }
       ],
       "dependencies": []
@@ -54,7 +54,7 @@
           "target": "right_arm",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/right_arm/000-right_arm.py",
-          "sha256": "7e8fd33a02774354f43f3a25fbfec4fac328c870fa63b5d9deab0ca8d421964c"
+          "sha256": "e1d9465f724106ab7138992857c9c5d19562dde3850a3ddde9e472fdf04631b0"
         }
       ],
       "dependencies": []
@@ -142,6 +142,34 @@
         }
       ],
       "dependencies": []
+    },
+    {
+      "id": "left_clip",
+      "label": "left_clip",
+      "cells": [
+        {
+          "id": "left_clip",
+          "target": "left_clip",
+          "order": 0,
+          "path": "design/cute_tissue_box/source/parts/left_clip/000-left_clip.py",
+          "sha256": "d7172fd48245f0d54a2071fcf9ee03fa074203f0b87496d91368b82bc96ea5e1"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "right_clip",
+      "label": "right_clip",
+      "cells": [
+        {
+          "id": "right_clip",
+          "target": "right_clip",
+          "order": 0,
+          "path": "design/cute_tissue_box/source/parts/right_clip/000-right_clip.py",
+          "sha256": "8824624325123d39b4ec24023a1516de687716c204ed42759af1bc0891dbe1cf"
+        }
+      ],
+      "dependencies": []
     }
   ],
   "objects": [
@@ -151,7 +179,7 @@
       "label": "Cream shell",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "83855b35c42443cbbc26bff0595959edda37a1683122ebbb526525f4c7b351c9",
+      "shapeHash": "d22f3c823321a4b6f5799521ec97d709e604275f91c0dc06feb3218aaf73c43e",
       "transform": {
         "positionMm": [
           0,
@@ -202,10 +230,37 @@
     {
       "id": "left_arm",
       "target": "left_arm",
-      "label": "Left ball arm",
+      "label": "Left curved arm",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "e430c8abda18028ffd95ea5fad8b35bec5f305b9fb3bd4320b208656dc0006a3",
+      "shapeHash": "7046dd59627b53c354cb6bb97e44b5556cb51c2bdc760cb132f467b51711bdd3",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "left_hand",
+      "target": "left_arm",
+      "label": "Left pink hand",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "280b3529199cc06d2efb4e8a662cf31ffc5a2e634079bb14c896eea7831124e4",
       "transform": {
         "positionMm": [
           0,
@@ -229,10 +284,37 @@
     {
       "id": "right_arm",
       "target": "right_arm",
-      "label": "Right ball arm",
+      "label": "Right curved arm",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "b80bc40c04fc8dffee8ae96d9b0471509cb27751098bc39cc50fed68a2da1c34",
+      "shapeHash": "1e2b9c89f108da29a557e67f06358416e400c9c4a61179e390e35bd98f3a3258",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "right_hand",
+      "target": "right_arm",
+      "label": "Right pink hand",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "2c8e964f39c1c5c50e463c3c7e77ef8dea5334d4993e71e433bac4a00b05fa9d",
       "transform": {
         "positionMm": [
           0,
@@ -441,11 +523,65 @@
         ]
       },
       "datums": []
+    },
+    {
+      "id": "left_clip",
+      "target": "left_clip",
+      "label": "left retaining clip",
+      "material": "petg",
+      "kind": "generated",
+      "shapeHash": "0b1706302f13d672b5bc2c1d112011be3bda761343d5dbb3dc812adf5cab7794",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "right_clip",
+      "target": "right_clip",
+      "label": "right retaining clip",
+      "material": "petg",
+      "kind": "generated",
+      "shapeHash": "a5d6a985b6cdc875804252657999c0543dbf4a6ae0f11e863a7df18c6ed552cf",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
     }
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-30T12:44:54.215Z",
+  "updatedAt": "2026-09-30T12:57:28.138Z",
   "parameters": {
     "shell": {
       "shell_width": 170,
@@ -463,7 +599,9 @@
       "arm_socket_z": 54,
       "top_ball_diameter": 15,
       "top_ball_x": 52,
-      "top_ball_y": 18
+      "top_ball_y": 18,
+      "arm_bearing_diameter": 14,
+      "arm_bearing_depth": 2.4
     },
     "tray": {
       "tray_width": 170,
@@ -487,7 +625,11 @@
       "left_arm_drop": 8,
       "left_arm_z": 54,
       "left_arm_rise": 2,
-      "left_arm_root_straight": 7
+      "left_arm_root_straight": 7,
+      "left_arm_groove_diameter": 5,
+      "left_arm_groove_width": 2,
+      "left_hand_socket_diameter": 5.4,
+      "left_hand_peg_diameter": 5
     },
     "right_arm": {
       "right_arm_length": 27,
@@ -498,7 +640,11 @@
       "right_arm_drop": 8,
       "right_arm_z": 54,
       "right_arm_rise": 2,
-      "right_arm_root_straight": 7
+      "right_arm_root_straight": 7,
+      "right_arm_groove_diameter": 5,
+      "right_arm_groove_width": 2,
+      "right_hand_socket_diameter": 5.4,
+      "right_hand_peg_diameter": 5
     },
     "left_leg": {
       "left_leg_x": -44,
@@ -560,6 +706,22 @@
       "bubble_height": 9,
       "bubble_relief": 0.5,
       "bubble_letter_size": 3.4
+    },
+    "left_clip": {
+      "left_clip_outer_diameter": 10.2,
+      "left_clip_inner_diameter": 5.2,
+      "left_clip_thickness": 1.5,
+      "left_clip_opening": 4.4,
+      "left_clip_x": 78.8,
+      "left_clip_z": 54
+    },
+    "right_clip": {
+      "right_clip_outer_diameter": 10.2,
+      "right_clip_inner_diameter": 5.2,
+      "right_clip_thickness": 1.5,
+      "right_clip_opening": 4.4,
+      "right_clip_x": 78.8,
+      "right_clip_z": 54
     }
   }
 }

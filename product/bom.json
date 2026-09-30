@@ -6,7 +6,9 @@
   "items": [
     {"id": "shell", "role": "removable_tissue_cover", "name": "奶油白纸巾盒上盖（含顶部装饰球）", "quantity": 1, "kind": "printed_part", "material": "PLA"},
     {"id": "tray", "role": "tissue_tray", "name": "浅粉色纸巾底托", "quantity": 1, "kind": "printed_part", "material": "PLA"},
-    {"id": "arms", "role": "key_ring_hanger", "name": "可旋转弯曲手臂和球手", "quantity": 2, "kind": "printed_part", "material": "PLA"},
+    {"id": "arms", "role": "key_ring_hanger", "name": "奶油白弯曲手臂（带转轴和卡环槽）", "quantity": 2, "kind": "printed_part", "material": "PLA"},
+    {"id": "hands", "role": "arm_end_cap", "name": "粉色球形手（带盲孔）", "quantity": 2, "kind": "printed_part", "material": "PLA"},
+    {"id": "arm_clips", "role": "arm_axial_retainer", "name": "手臂转轴开口卡环", "quantity": 2, "kind": "printed_part", "material": "PETG"},
     {"id": "legs", "role": "phone_support", "name": "可旋转短腿和椭圆鞋", "quantity": 2, "kind": "printed_part", "material": "PLA"}
   ],
   "notes": ["纯机械产品，无电子板及电气采购件。", "旋转接合与手机承托能力需实体样件验证。", "表情细字及 OH! 气泡建议贴纸或喷印。"]

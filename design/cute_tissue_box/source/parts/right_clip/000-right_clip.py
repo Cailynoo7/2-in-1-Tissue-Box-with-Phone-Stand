@@ -1,0 +1,13 @@
+clip_outer_diameter=param("right_clip_outer_diameter",10.2)
+clip_inner_diameter=param("right_clip_inner_diameter",5.2)
+clip_thickness=param("right_clip_thickness",1.5)
+clip_opening=param("right_clip_opening",4.4)
+clip_x=param("right_clip_x",78.8)
+clip_z=param("right_clip_z",54.0)
+side=1
+clip=Pos(side*clip_x,0,clip_z)*Rot(0,90,0)*Cylinder(clip_outer_diameter/2,clip_thickness)
+bore=Pos(side*clip_x,0,clip_z)*Rot(0,90,0)*Cylinder(clip_inner_diameter/2,clip_thickness+0.4)
+mouth=Pos(side*clip_x,clip_outer_diameter/2,clip_z)*Box(clip_thickness+0.6,clip_outer_diameter,clip_opening)
+clip=clip-bore-mouth
+clip.color=Color(0.96,0.76,0.83)
+publish("right_clip",clip,"right retaining clip",material="petg")
