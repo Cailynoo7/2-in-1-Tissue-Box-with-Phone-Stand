@@ -1,9 +1,10 @@
-arm_length=param("left_arm_length",22.0)
+arm_length=param("left_arm_length",20.0)
+arm_forward=param("left_arm_forward",19.0)
 arm_diameter=param("left_arm_diameter",7.4)
 arm_ball_diameter=param("left_arm_ball_diameter",17.0)
 arm_pivot_diameter=param("left_arm_pivot_diameter",6.4)
 arm_flange_diameter=param("left_arm_flange_diameter",13.0)
-arm_drop=param("left_arm_drop",6.0)
+arm_drop=param("left_arm_drop",5.0)
 arm_z=param("left_arm_z",54.0)
 arm_rise=param("left_arm_rise",0.5)
 arm_root_straight=param("left_arm_root_straight",3.5)
@@ -24,21 +25,24 @@ groove_core=Pos(side*groove_center,0,arm_z)*Rot(0,90,0)*Cylinder(arm_groove_diam
 shaft=shaft-(groove_outer-groove_core)
 root_x=side*(wall_x+flange_gap+flange_thickness)
 bend_x=side*(wall_x+flange_gap+flange_thickness+arm_root_straight)
-end_x=side*(wall_x+arm_length-1.5)
+ball_center=Vector(side*(wall_x+arm_length),-arm_forward,arm_z-arm_drop)
+tangent=Vector(side*0.52,-0.83,-0.21).normalized()
+end=ball_center-tangent*2.0
+control2=ball_center-tangent*12.0+Vector(0,0,arm_rise)
 root_edge=Line((root_x,0,arm_z),(bend_x,0,arm_z)).edges()[0]
-bend_edge=Bezier((bend_x,0,arm_z),(side*(wall_x+11),0,arm_z+arm_rise),(side*(wall_x+17),0,arm_z-1),(end_x,0,arm_z-arm_drop)).edges()[0]
+bend_edge=Bezier((bend_x,0,arm_z),(side*(wall_x+10.5),0,arm_z),control2,end).edges()[0]
 path=Wire([root_edge,bend_edge])
 profile=Plane(origin=(root_x,0,arm_z),x_dir=(0,1,0),z_dir=(side,0,0))*Circle(arm_diameter/2)
 curved=sweep(profile,path=path)
 arm=flange+shaft+curved
 arm.color=Color(0.96,0.95,0.87)
-ball=Pos(side*(wall_x+arm_length),0,arm_z-arm_drop)*Sphere(arm_ball_diameter/2)
+ball=Pos(ball_center)*Sphere(arm_ball_diameter/2)
 ball.color=Color(0.96,0.76,0.83)
 socket_diameter=param("left_hand_socket_diameter",5.4)
 peg_diameter=param("left_hand_peg_diameter",5.0)
-peg=Pos(side*(wall_x+arm_length-5.0),0,arm_z-arm_drop)*Rot(0,90,0)*Cylinder(peg_diameter/2,9.0)
+peg=Plane(origin=ball_center-tangent*5.0,z_dir=tangent)*Cylinder(peg_diameter/2,12.0)
 arm=(arm-ball)+peg
 publish("left_arm",arm,"Left curved arm",material="pla")
-socket=Pos(side*(wall_x+arm_length-5.0),0,arm_z-arm_drop)*Rot(0,90,0)*Cylinder(socket_diameter/2,9.4)
+socket=Plane(origin=ball_center-tangent*4.5,z_dir=tangent)*Cylinder(socket_diameter/2,11.0)
 ball=ball-socket
 publish("left_hand",ball,"Left pink hand",material="pla")

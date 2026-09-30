@@ -1,26 +1,26 @@
 {
   "designId": "cute_tissue_box",
-  "revision": "de7f8601dfa1bb7140e8d1c65e9c71834685b0ea78bf622293df54492cde1783",
+  "revision": "5cb2487314351480894a51275065eac4a319879a4fe540ecb94fbf5672958e52",
   "schemaVersion": 2,
-  "exportId": "export-3dd23ac1f1a3a10a01f76988ee9ff834",
-  "generatedAt": "2026-09-30T12:57:28.138Z",
-  "designSha256": "6977e8728b7d4e5ecbf26b2c12a6ee73b2a42dc8a41b343eb3b3891fd3d3de44",
+  "exportId": "export-2602390b92da82bd04c5ae0b5a0538f7",
+  "generatedAt": "2026-09-30T13:58:40.385Z",
+  "designSha256": "ecf4038531e5bb6a66f152ef9ace4c66a5a5703152e28aa395f78cf2715c2aa3",
   "role": "tissue_box",
-  "stateHash": "c32a7fb8931d438ab871b8df5999858341512cac7423dd772f611e5f9eaa91f1",
+  "stateHash": "7698b944a9ca09cad320f209295dc373cc4a576ba0b085f571f12932c7692ede",
   "stateManifest": {
     "schemaVersion": 3,
     "designId": "cute_tissue_box",
     "role": "tissue_box",
     "design": {
-      "revision": "de7f8601dfa1bb7140e8d1c65e9c71834685b0ea78bf622293df54492cde1783",
-      "designSha256": "afd767ce33a4cf7246f956d26860fa96f2d87fb5af03c8089107446e5eaee76f",
-      "manifestSha256": "ec41cada5665a40296ed6cdf130b5b3f55a87149bb0f9038a6a5b3cd5d6dc92a",
-      "stepSha256": "00ae39292222d4f21a950d48a7a51b2db350319ec5ee433e8f4dc09ec7b368e1",
+      "revision": "5cb2487314351480894a51275065eac4a319879a4fe540ecb94fbf5672958e52",
+      "designSha256": "86b1f27efe608040b9362cbf3156931f1fea082159bd2e81acd88ca5a45c9742",
+      "manifestSha256": "36f1d65e0b4062570f58dd2779179527c1ed0bad4974fec3391d3edf9fad76f7",
+      "stepSha256": "12b86c58c1092002f5f71766878c0cf744781a00d6f11fae8d8b78888539782c",
       "pcbReleases": []
     },
     "brief": {
       "path": "design/cute_tissue_box/README.md",
-      "sha256": "440417bbb00e85caba814d3cf59aa03fb3cdb84e4e3eee8273ac103d3f4147c5"
+      "sha256": "51d6f419d1178152d723de7063f5c280942179b61e6873d0e43d03c598c0d735"
     },
     "requirement": {
       "artifactContractPath": "product/contract.json",
@@ -63,11 +63,11 @@
         "step"
       ]
     },
-    "stateHash": "c32a7fb8931d438ab871b8df5999858341512cac7423dd772f611e5f9eaa91f1"
+    "stateHash": "7698b944a9ca09cad320f209295dc373cc4a576ba0b085f571f12932c7692ede"
   },
   "buildArtifacts": {
-    "manifestSha256": "ec41cada5665a40296ed6cdf130b5b3f55a87149bb0f9038a6a5b3cd5d6dc92a",
-    "stepSha256": "00ae39292222d4f21a950d48a7a51b2db350319ec5ee433e8f4dc09ec7b368e1"
+    "manifestSha256": "36f1d65e0b4062570f58dd2779179527c1ed0bad4974fec3391d3edf9fad76f7",
+    "stepSha256": "12b86c58c1092002f5f71766878c0cf744781a00d6f11fae8d8b78888539782c"
   },
   "exportAlgorithm": {
     "version": 1,
@@ -77,10 +77,10 @@
     "cheeks/cheeks": "ab09790f68a0896d53f2eadbb4664287d559c921a4657567f5b2e27624d18ccd",
     "face/face": "9bba1c6589b289a22e8ce6b0dbfb5a3c5e95946443c9745eb77721e125ea4e0f",
     "highlights/highlights": "043d928e922f418851468d39691be9a5f0129f608dc08abe5bfc79c469f7550c",
-    "left_arm/left_arm": "e755f96e50fcc2a4c4f550a799f5d92595e104697c3ee002b1ef4b6168bc0ad8",
+    "left_arm/left_arm": "b86ffe9fe623a0de9cb91d6c5fd9e8b5703a7f91408a8f8a8d87e5c8ae91fa49",
     "left_clip/left_clip": "d7172fd48245f0d54a2071fcf9ee03fa074203f0b87496d91368b82bc96ea5e1",
     "left_leg/left_leg": "2eac9be60d10ed70e9de2fe3fe93c152c5bc79be759b831b8de4d26f8888240f",
-    "right_arm/right_arm": "e1d9465f724106ab7138992857c9c5d19562dde3850a3ddde9e472fdf04631b0",
+    "right_arm/right_arm": "c05aba4a21a368434b5a01cfd47d0a1b03f4d6f0ad4b16d4e86b9bdcdc307d55",
     "right_clip/right_clip": "8824624325123d39b4ec24023a1516de687716c204ed42759af1bc0891dbe1cf",
     "right_leg/right_leg": "c1d7bd0fc3544d94ff94ecbe89d7266bd793bfd4799ba7e50ea4e899aff071a1",
     "shell/shell": "0325d32140351172e5d497e2dad1a8ed0f796f35d55b3f13d0bec0749586082c",
@@ -92,15 +92,15 @@
     "cheeks": "ff6d08a6daed766a1d1155d4a3d6b56e3dbc4f02d04847e3e8a333768d609ddb",
     "eye_highlights": "cdf34b7ae0b866b7f360a95f649d2c51131bcb6139233d676771c7fc707c13d4",
     "face_black": "1df2f24c592fc50544b4638ba830a7ffe1b0b82fbad145a91f52995f581c3207",
-    "left_arm": "7046dd59627b53c354cb6bb97e44b5556cb51c2bdc760cb132f467b51711bdd3",
+    "left_arm": "36dafbac29322ac90fcb8ea7d65f83e8a0cc58e2e6fd80405179f710b31ffbc2",
     "left_clip": "0b1706302f13d672b5bc2c1d112011be3bda761343d5dbb3dc812adf5cab7794",
-    "left_hand": "280b3529199cc06d2efb4e8a662cf31ffc5a2e634079bb14c896eea7831124e4",
+    "left_hand": "a5172be01a015da5873df3b3a187e9e5d37865628203ca14e427aebf80f9fdb1",
     "left_leg": "54bc5592f9ce3782fe3dd7af1b3a293f58358eb0e3ee1e37e8964526cef33d70",
     "oh_bubble": "4892871bd8c88e9d855050c73ec1a0a1cf1d3b83bcb579cd1a70f20553f930a5",
     "oh_letters": "f330b010105e2c53072aa83af8612da654ea5517b6890c7ce71eb02aceef0233",
-    "right_arm": "1e2b9c89f108da29a557e67f06358416e400c9c4a61179e390e35bd98f3a3258",
+    "right_arm": "f2c5965206ed21d3a2fba43e164a2d39b73654b21019b1b27061b11753fc9ba8",
     "right_clip": "a5d6a985b6cdc875804252657999c0543dbf4a6ae0f11e863a7df18c6ed552cf",
-    "right_hand": "2c8e964f39c1c5c50e463c3c7e77ef8dea5334d4993e71e433bac4a00b05fa9d",
+    "right_hand": "0520a0dd99a7abb4254b6c6fc17e9bfbeb7f74fa7d3c07b09b2a7dd7cc7a8c57",
     "right_leg": "b24ab078e17a9f846639e46bb3253ef1c22f2cae5a880b5a149980e522ae09a6",
     "shell": "d22f3c823321a4b6f5799521ec97d709e604275f91c0dc06feb3218aaf73c43e",
     "tray": "70c68dbe334e4fd0949813da6dff341305db98338278c786a3956ce221bf2ac5"
@@ -114,10 +114,10 @@
   },
   "artifacts": [
     {
-      "path": "manufacturing/cute_tissue_box/releases/export-3dd23ac1f1a3a10a01f76988ee9ff834/model.step",
+      "path": "manufacturing/cute_tissue_box/releases/export-2602390b92da82bd04c5ae0b5a0538f7/model.step",
       "role": "model/step",
-      "sha256": "00ae39292222d4f21a950d48a7a51b2db350319ec5ee433e8f4dc09ec7b368e1",
-      "sizeBytes": 1176967
+      "sha256": "12b86c58c1092002f5f71766878c0cf744781a00d6f11fae8d8b78888539782c",
+      "sizeBytes": 1309165
     }
   ],
   "interference": {
@@ -125,8 +125,8 @@
     "counts": {
       "objects": 15,
       "pairs": 105,
-      "exact": 0,
-      "cached": 19,
+      "exact": 10,
+      "cached": 8,
       "interference": 0,
       "undeclared": 0,
       "over_budget": 0,
@@ -139,9 +139,9 @@
     "algorithm": "hmac-sha256",
     "keyId": "30279c2735c41c577e9f6c0a828b1620",
     "projectId": "a31bf7f7-7163-4148-9f76-0a00b4fcf218",
-    "receiptPath": "manufacturing/cute_tissue_box/releases/export-3dd23ac1f1a3a10a01f76988ee9ff834/receipt.json",
-    "payloadSha256": "c1f53cab358c2b594fa91c68fd1f5526e16c8732f7fb08049f9f6e46fc98a7e8",
-    "mac": "6d5932e39dca7a7631f3f6d2f23cc1c0133ce2ca776fc02e237a27adb0efc243"
+    "receiptPath": "manufacturing/cute_tissue_box/releases/export-2602390b92da82bd04c5ae0b5a0538f7/receipt.json",
+    "payloadSha256": "d3fd725fb8f0587def64c8aba0e03cc80e3a44aff56dd920a9a199f1873377a3",
+    "mac": "8af61f93ce5d0c7a6238aeab3e3847ab9ce7447ac3459febfecab3006dc9f78d"
   },
   "status": "handoff"
 }

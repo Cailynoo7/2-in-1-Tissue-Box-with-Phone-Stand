@@ -40,7 +40,7 @@
           "target": "left_arm",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/left_arm/000-left_arm.py",
-          "sha256": "e755f96e50fcc2a4c4f550a799f5d92595e104697c3ee002b1ef4b6168bc0ad8"
+          "sha256": "b86ffe9fe623a0de9cb91d6c5fd9e8b5703a7f91408a8f8a8d87e5c8ae91fa49"
         }
       ],
       "dependencies": []
@@ -54,7 +54,7 @@
           "target": "right_arm",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/right_arm/000-right_arm.py",
-          "sha256": "e1d9465f724106ab7138992857c9c5d19562dde3850a3ddde9e472fdf04631b0"
+          "sha256": "c05aba4a21a368434b5a01cfd47d0a1b03f4d6f0ad4b16d4e86b9bdcdc307d55"
         }
       ],
       "dependencies": []
@@ -233,7 +233,7 @@
       "label": "Left curved arm",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "7046dd59627b53c354cb6bb97e44b5556cb51c2bdc760cb132f467b51711bdd3",
+      "shapeHash": "36dafbac29322ac90fcb8ea7d65f83e8a0cc58e2e6fd80405179f710b31ffbc2",
       "transform": {
         "positionMm": [
           0,
@@ -260,7 +260,7 @@
       "label": "Left pink hand",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "280b3529199cc06d2efb4e8a662cf31ffc5a2e634079bb14c896eea7831124e4",
+      "shapeHash": "a5172be01a015da5873df3b3a187e9e5d37865628203ca14e427aebf80f9fdb1",
       "transform": {
         "positionMm": [
           0,
@@ -287,7 +287,7 @@
       "label": "Right curved arm",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "1e2b9c89f108da29a557e67f06358416e400c9c4a61179e390e35bd98f3a3258",
+      "shapeHash": "f2c5965206ed21d3a2fba43e164a2d39b73654b21019b1b27061b11753fc9ba8",
       "transform": {
         "positionMm": [
           0,
@@ -314,7 +314,7 @@
       "label": "Right pink hand",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "2c8e964f39c1c5c50e463c3c7e77ef8dea5334d4993e71e433bac4a00b05fa9d",
+      "shapeHash": "0520a0dd99a7abb4254b6c6fc17e9bfbeb7f74fa7d3c07b09b2a7dd7cc7a8c57",
       "transform": {
         "positionMm": [
           0,
@@ -581,7 +581,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-30T12:57:28.138Z",
+  "updatedAt": "2026-09-30T13:58:40.385Z",
   "parameters": {
     "shell": {
       "shell_width": 170,
@@ -629,7 +629,8 @@
       "left_arm_groove_diameter": 5,
       "left_arm_groove_width": 2,
       "left_hand_socket_diameter": 5.4,
-      "left_hand_peg_diameter": 5
+      "left_hand_peg_diameter": 5,
+      "left_arm_forward": 19
     },
     "right_arm": {
       "right_arm_length": 27,
@@ -644,7 +645,8 @@
       "right_arm_groove_diameter": 5,
       "right_arm_groove_width": 2,
       "right_hand_socket_diameter": 5.4,
-      "right_hand_peg_diameter": 5
+      "right_hand_peg_diameter": 5,
+      "right_arm_forward": 19
     },
     "left_leg": {
       "left_leg_x": -44,
