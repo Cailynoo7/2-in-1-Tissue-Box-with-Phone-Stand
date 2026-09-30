@@ -26,7 +26,7 @@
           "target": "tray",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/tray/000-tray.py",
-          "sha256": "70b78a276f3bcf9152a711fedaa4954a35d3e07026106db00bfb1695a815b69c"
+          "sha256": "0cc29009f1998f958e6d48fc0f83e7db0494a67c6b22cf289292987eac28c236"
         }
       ],
       "dependencies": []
@@ -40,7 +40,7 @@
           "target": "left_arm",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/left_arm/000-left_arm.py",
-          "sha256": "b86ffe9fe623a0de9cb91d6c5fd9e8b5703a7f91408a8f8a8d87e5c8ae91fa49"
+          "sha256": "42a1be5f76aaf6d2cc1970b4c564b95660493fb8b8531def57367c7d5c6fb140"
         }
       ],
       "dependencies": []
@@ -54,7 +54,7 @@
           "target": "right_arm",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/right_arm/000-right_arm.py",
-          "sha256": "c05aba4a21a368434b5a01cfd47d0a1b03f4d6f0ad4b16d4e86b9bdcdc307d55"
+          "sha256": "f1a48f46f9fb6f9d373fb0b85a0a3675e3a45e9471e2430afd8070b68409d312"
         }
       ],
       "dependencies": []
@@ -206,7 +206,7 @@
       "label": "Pink tray",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "70c68dbe334e4fd0949813da6dff341305db98338278c786a3956ce221bf2ac5",
+      "shapeHash": "2af0e787ce3b66758fdf7bbedf6a9ebcbdca0481dc884610eba5fa824b7c79a1",
       "transform": {
         "positionMm": [
           0,
@@ -233,7 +233,7 @@
       "label": "Left curved arm",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "36dafbac29322ac90fcb8ea7d65f83e8a0cc58e2e6fd80405179f710b31ffbc2",
+      "shapeHash": "b5065324c42282025ab5789be368b34f4eeddcae56991f9dcbcc4030c915a0f0",
       "transform": {
         "positionMm": [
           0,
@@ -260,7 +260,7 @@
       "label": "Left pink hand",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "a5172be01a015da5873df3b3a187e9e5d37865628203ca14e427aebf80f9fdb1",
+      "shapeHash": "89bbf6e86f3bbd8295a37f10b397690b9c7667639505a9108597c13f59261d8f",
       "transform": {
         "positionMm": [
           0,
@@ -287,7 +287,7 @@
       "label": "Right curved arm",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "f2c5965206ed21d3a2fba43e164a2d39b73654b21019b1b27061b11753fc9ba8",
+      "shapeHash": "25d1d26f1740ad200ca56d4c208215ecbb34158fc0e91df526be0e7a226cdbef",
       "transform": {
         "positionMm": [
           0,
@@ -314,7 +314,7 @@
       "label": "Right pink hand",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "0520a0dd99a7abb4254b6c6fc17e9bfbeb7f74fa7d3c07b09b2a7dd7cc7a8c57",
+      "shapeHash": "8043ad262a48ca4285d53cc643ae637f1e1d2ee65ef1801023b5b72a78f319aa",
       "transform": {
         "positionMm": [
           0,
@@ -581,7 +581,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-30T13:58:40.385Z",
+  "updatedAt": "2026-09-30T14:16:39.148Z",
   "parameters": {
     "shell": {
       "shell_width": 170,
@@ -614,39 +614,40 @@
       "leg_socket_spacing": 88,
       "leg_socket_z": 13,
       "tray_lip_height": 7,
-      "tray_lip_clearance": 0.3
+      "tray_lip_clearance": 0.3,
+      "tray_bottom_edge_radius": 5
     },
     "left_arm": {
-      "left_arm_length": 27,
+      "left_arm_length": 22,
       "left_arm_diameter": 7.4,
-      "left_arm_ball_diameter": 17,
+      "left_arm_ball_diameter": 20,
       "left_arm_pivot_diameter": 6.4,
       "left_arm_flange_diameter": 12,
-      "left_arm_drop": 8,
+      "left_arm_drop": 6,
       "left_arm_z": 54,
-      "left_arm_rise": 2,
-      "left_arm_root_straight": 7,
+      "left_arm_rise": 0.5,
+      "left_arm_root_straight": 4,
       "left_arm_groove_diameter": 5,
       "left_arm_groove_width": 2,
       "left_hand_socket_diameter": 5.4,
       "left_hand_peg_diameter": 5,
-      "left_arm_forward": 19
+      "left_arm_forward": 21
     },
     "right_arm": {
-      "right_arm_length": 27,
+      "right_arm_length": 22,
       "right_arm_diameter": 7.4,
-      "right_arm_ball_diameter": 17,
+      "right_arm_ball_diameter": 20,
       "right_arm_pivot_diameter": 6.4,
       "right_arm_flange_diameter": 12,
-      "right_arm_drop": 8,
+      "right_arm_drop": 6,
       "right_arm_z": 54,
-      "right_arm_rise": 2,
-      "right_arm_root_straight": 7,
+      "right_arm_rise": 0.5,
+      "right_arm_root_straight": 4,
       "right_arm_groove_diameter": 5,
       "right_arm_groove_width": 2,
       "right_hand_socket_diameter": 5.4,
       "right_hand_peg_diameter": 5,
-      "right_arm_forward": 19
+      "right_arm_forward": 21
     },
     "left_leg": {
       "left_leg_x": -44,

@@ -4,12 +4,15 @@ tray_height=param("tray_height",23.0)
 tray_wall=param("tray_wall",2.4)
 tray_corner_radius=param("tray_corner_radius",28.5)
 tray_floor=param("tray_floor",2.8)
+tray_bottom_edge_radius=param("tray_bottom_edge_radius",5.0)
 leg_socket_diameter=param("leg_socket_diameter",7.0)
 leg_socket_spacing=param("leg_socket_spacing",88.0)
 leg_socket_z=param("leg_socket_z",13.0)
 tray_lip_height=param("tray_lip_height",7.0)
 tray_lip_clearance=param("tray_lip_clearance",0.3)
 outer=extrude(RectangleRounded(tray_width,tray_depth,tray_corner_radius),amount=tray_height)
+bottom_edges=[e for e in outer.edges() if e.bounding_box().max.Z<0.01]
+outer=fillet(bottom_edges,radius=tray_bottom_edge_radius)
 inner=Pos(0,0,tray_floor)*extrude(RectangleRounded(tray_width-2*tray_wall,tray_depth-2*tray_wall,tray_corner_radius-tray_wall),amount=tray_height+1)
 tray=outer-inner
 lip_outer_w=tray_width-2*tray_wall-2*tray_lip_clearance
