@@ -5,12 +5,15 @@ arm_pivot_diameter=param("right_arm_pivot_diameter",6.4)
 arm_flange_diameter=param("right_arm_flange_diameter",12.0)
 arm_drop=param("right_arm_drop",8.0)
 arm_z=param("right_arm_z",54.0)
-flange=Pos(87.2,0,arm_z)*Rot(0,90,0)*Cylinder(arm_flange_diameter/2,2.0)
-shaft=Pos(84.0,0,arm_z)*Rot(0,90,0)*Cylinder(arm_pivot_diameter/2,5.5)
-upper=Pos(95.6,0,arm_z)*Rot(0,90,0)*Cylinder(arm_diameter/2,15.7)
-bend=Pos(103.7,0,arm_z)*Sphere(arm_diameter/2)
-lower=Pos(108.8,0,arm_z-arm_drop/2)*Rot(0,43,0)*Cylinder(arm_diameter/2,11)
-ball=Pos(115,0,arm_z-arm_drop)*Sphere(arm_ball_diameter/2)
-arm=flange+shaft+upper+bend+lower+ball
+arm_rise=param("right_arm_rise",2.0)
+side=1
+root_x=side*88.0
+flange=Pos(side*87.2,0,arm_z)*Rot(0,90,0)*Cylinder(arm_flange_diameter/2,2.0)
+shaft=Pos(side*84.0,0,arm_z)*Rot(0,90,0)*Cylinder(arm_pivot_diameter/2,5.5)
+path=ThreePointArc((root_x,0,arm_z),(side*(88+arm_length*0.55),0,arm_z+arm_rise),(side*(88+arm_length*0.92),0,arm_z-arm_drop))
+profile=Plane(origin=(root_x,0,arm_z),x_dir=(0,1,0),z_dir=(side,0,0))*Circle(arm_diameter/2)
+curved=sweep(profile,path=path)
+ball=Pos(side*(88+arm_length),0,arm_z-arm_drop)*Sphere(arm_ball_diameter/2)
+arm=flange+shaft+curved+ball
 arm.color=Color(0.86,0.69,0.77)
 publish("right_arm",arm,"Right ball arm",material="pla")

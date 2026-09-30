@@ -4,11 +4,22 @@ eye_z=param("face_eye_z",60.0)
 mouth_width=param("face_mouth_width",11.0)
 mouth_z=param("face_mouth_z",46.0)
 mouth_stroke=param("face_mouth_stroke",2.0)
+mouth_dip=param("face_mouth_dip",3.0)
 face_depth=param("face_relief",0.65)
+blush_mark_length=param("face_blush_mark_length",3.1)
+blush_mark_diameter=param("face_blush_mark_diameter",0.9)
 left=Pos(-eye_spacing/2,-52.5,eye_z)*Rot(90,0,0)*extrude(Circle(eye_diameter/2),amount=face_depth)
 right=Pos(eye_spacing/2,-52.5,eye_z)*Rot(90,0,0)*extrude(Circle(eye_diameter/2),amount=face_depth)
-m1=Pos(-mouth_width/4,-53.5,mouth_z-1.3)*Rot(0,121,0)*Cylinder(mouth_stroke/2,6.0)
-m2=Pos(mouth_width/4,-53.5,mouth_z-1.3)*Rot(0,59,0)*Cylinder(mouth_stroke/2,6.0)
-black=left+right+m1+m2
+start=(-mouth_width/2,-53.8,mouth_z)
+mid=(0,-53.8,mouth_z-mouth_dip)
+end=(mouth_width/2,-53.8,mouth_z)
+smile_path=ThreePointArc(start,mid,end)
+smile_profile=Plane(origin=start,x_dir=(0,1,0),z_dir=(0.85,0,-0.53))*Circle(mouth_stroke/2)
+smile=sweep(smile_profile,path=smile_path)
+black=left+right+smile
+for side in (-1,1):
+    for offset in (-3.4,0,3.4):
+        slash=Pos(side*28.5+offset,-53.55,49.2)*Rot(0,22,0)*Cylinder(blush_mark_diameter/2,blush_mark_length)
+        black=black+slash
 black.color=Color(0.04,0.04,0.04)
-publish("face_black",black,"Eyes and smile",material="pla")
+publish("face_black",black,"Eyes smile and blush",material="pla")
