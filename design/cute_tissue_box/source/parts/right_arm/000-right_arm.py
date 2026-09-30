@@ -6,11 +6,16 @@ arm_flange_diameter=param("right_arm_flange_diameter",12.0)
 arm_drop=param("right_arm_drop",8.0)
 arm_z=param("right_arm_z",54.0)
 arm_rise=param("right_arm_rise",2.0)
+arm_root_straight=param("right_arm_root_straight",7.0)
 side=1
 root_x=side*88.0
+bend_x=side*(88+arm_root_straight)
+end_x=side*(88+arm_length*0.92)
 flange=Pos(side*87.2,0,arm_z)*Rot(0,90,0)*Cylinder(arm_flange_diameter/2,2.0)
 shaft=Pos(side*84.0,0,arm_z)*Rot(0,90,0)*Cylinder(arm_pivot_diameter/2,5.5)
-path=ThreePointArc((root_x,0,arm_z),(side*(88+arm_length*0.55),0,arm_z+arm_rise),(side*(88+arm_length*0.92),0,arm_z-arm_drop))
+root_edge=Line((root_x,0,arm_z),(bend_x,0,arm_z)).edges()[0]
+bend_edge=Bezier((bend_x,0,arm_z),(side*(88+arm_root_straight+4),0,arm_z),(side*(88+arm_length*0.72),0,arm_z+4*arm_rise),(end_x,0,arm_z-arm_drop)).edges()[0]
+path=Wire([root_edge,bend_edge])
 profile=Plane(origin=(root_x,0,arm_z),x_dir=(0,1,0),z_dir=(side,0,0))*Circle(arm_diameter/2)
 curved=sweep(profile,path=path)
 ball=Pos(side*(88+arm_length),0,arm_z-arm_drop)*Sphere(arm_ball_diameter/2)

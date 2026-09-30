@@ -12,7 +12,7 @@
           "target": "shell",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/shell/000-shell.py",
-          "sha256": "ebf4a86651435c6657630c624f71f9d6f8dd19e4723ffcb8fc4e01fbe8cc33d8"
+          "sha256": "36e8d7d0274446fddbd50a9d62bd10da50e6384841d1c3557c5ca9afe78eb96b"
         }
       ],
       "dependencies": []
@@ -26,7 +26,7 @@
           "target": "tray",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/tray/000-tray.py",
-          "sha256": "5688c4c99a73a8b2caca56b494a2d09ff0f217bc09bf43c36cfd47cfba437fe8"
+          "sha256": "70b78a276f3bcf9152a711fedaa4954a35d3e07026106db00bfb1695a815b69c"
         }
       ],
       "dependencies": []
@@ -40,7 +40,7 @@
           "target": "left_arm",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/left_arm/000-left_arm.py",
-          "sha256": "66d1541aa79b45fdbdd2559db6287a1ca7ef475dc305a7b72e586b849a181670"
+          "sha256": "e6b36ed6862dc4b6c1abdc77ff78045ac6505d33cd93be50f2728c61f6d6a0c2"
         }
       ],
       "dependencies": []
@@ -54,7 +54,7 @@
           "target": "right_arm",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/right_arm/000-right_arm.py",
-          "sha256": "f02d85bc0d6676df016c102d2f2f554597464b50874e768276a3cf129481a38e"
+          "sha256": "7e8fd33a02774354f43f3a25fbfec4fac328c870fa63b5d9deab0ca8d421964c"
         }
       ],
       "dependencies": []
@@ -151,7 +151,7 @@
       "label": "Cream shell",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "e645e204d8695131be9c40d02b89c731114f2deb2967f0bf2896e53d64a1a11c",
+      "shapeHash": "83855b35c42443cbbc26bff0595959edda37a1683122ebbb526525f4c7b351c9",
       "transform": {
         "positionMm": [
           0,
@@ -178,7 +178,7 @@
       "label": "Pink tray",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "93b777063a6353acdbc10ef1974547eb784e2ae8e70442496c01575fbb8e34c0",
+      "shapeHash": "70c68dbe334e4fd0949813da6dff341305db98338278c786a3956ce221bf2ac5",
       "transform": {
         "positionMm": [
           0,
@@ -205,7 +205,7 @@
       "label": "Left ball arm",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "7e1f0af22b1d6236db161d775db303c3b38bd21201e671358aeef0170599a81a",
+      "shapeHash": "e430c8abda18028ffd95ea5fad8b35bec5f305b9fb3bd4320b208656dc0006a3",
       "transform": {
         "positionMm": [
           0,
@@ -232,7 +232,7 @@
       "label": "Right ball arm",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "7da676f89dfcf6d4d462b0eb3bf8a47a5b89c4d26ca57ede3823b9002863f804",
+      "shapeHash": "b80bc40c04fc8dffee8ae96d9b0471509cb27751098bc39cc50fed68a2da1c34",
       "transform": {
         "positionMm": [
           0,
@@ -421,7 +421,7 @@
       "label": "OH lettering",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "d59daad920f6e114b21f7994e7e97a5dc1e9ea6f28f5cfa08f7a8b158ba1d983",
+      "shapeHash": "f330b010105e2c53072aa83af8612da654ea5517b6890c7ce71eb02aceef0233",
       "transform": {
         "positionMm": [
           0,
@@ -445,32 +445,32 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-30T11:45:35.375Z",
+  "updatedAt": "2026-09-30T12:44:54.215Z",
   "parameters": {
     "shell": {
       "shell_width": 170,
       "shell_depth": 105,
-      "shell_height": 82,
+      "shell_height": 72,
       "shell_bottom": 23,
       "shell_wall": 2.4,
-      "shell_corner_radius": 19,
-      "shell_roof_radius": 16,
-      "shell_roof_thickness": 10,
+      "shell_corner_radius": 28.5,
+      "shell_roof_radius": 22,
+      "shell_roof_thickness": 17,
       "slot_length": 74,
-      "slot_width": 9,
-      "slot_y": 5,
+      "slot_width": 18,
+      "slot_y": 0,
       "arm_socket_diameter": 7,
       "arm_socket_z": 54,
       "top_ball_diameter": 15,
-      "top_ball_x": 56,
-      "top_ball_y": 24
+      "top_ball_x": 52,
+      "top_ball_y": 18
     },
     "tray": {
       "tray_width": 170,
       "tray_depth": 105,
       "tray_height": 23,
       "tray_wall": 2.4,
-      "tray_corner_radius": 19,
+      "tray_corner_radius": 28.5,
       "tray_floor": 2.8,
       "leg_socket_diameter": 7,
       "leg_socket_spacing": 88,
@@ -486,7 +486,8 @@
       "left_arm_flange_diameter": 12,
       "left_arm_drop": 8,
       "left_arm_z": 54,
-      "left_arm_rise": 2
+      "left_arm_rise": 2,
+      "left_arm_root_straight": 7
     },
     "right_arm": {
       "right_arm_length": 27,
@@ -496,7 +497,8 @@
       "right_arm_flange_diameter": 12,
       "right_arm_drop": 8,
       "right_arm_z": 54,
-      "right_arm_rise": 2
+      "right_arm_rise": 2,
+      "right_arm_root_straight": 7
     },
     "left_leg": {
       "left_leg_x": -44,
