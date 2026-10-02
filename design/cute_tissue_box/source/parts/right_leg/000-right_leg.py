@@ -4,13 +4,13 @@ leg_pivot_length=param("right_leg_pivot_length",13.8)
 leg_pivot_outer_y=param("right_leg_pivot_outer_y",-53.0)
 leg_pivot_z=param("right_leg_pivot_z",13.0)
 leg_flange_diameter=param("right_leg_flange_diameter",16.0)
-leg_flange_thickness=param("right_leg_flange_thickness",6.0)
+leg_flange_thickness=param("right_leg_flange_thickness",14.0)
 leg_flange_front_y=param("right_leg_flange_front_y",-56.0)
 leg_root_clearance=param("right_leg_root_clearance",0.25)
 leg_groove_diameter=param("right_leg_groove_diameter",5.0)
 leg_groove_width=param("right_leg_groove_width",1.7)
 leg_groove_y=param("right_leg_groove_y",-41.2)
-leg_stem_diameter=param("right_leg_stem_diameter",14.0)
+leg_stem_diameter=param("right_leg_stem_diameter",16.0)
 leg_extension=param("right_leg_extension",19.0)
 shoe_width=param("right_leg_shoe_width",38.0)
 shoe_height=param("right_leg_shoe_height",50.0)
@@ -37,16 +37,25 @@ shoe_back=-54.5-leg_extension
 shoe_front=shoe_back-shoe_thickness
 def section(y,z,width,height):
     return Plane(origin=(leg_x,y,z),x_dir=(1,0,0),z_dir=(0,-1,0))*SlotOverall(height,width,rotation=90)
+# Monotonic capsule sections keep the outsole as the largest cross section.
+# Closely spaced ruled stations make a calm taper without a bulging spline.
 sections=[
-    section(-53.0,leg_pivot_z,leg_stem_diameter,leg_stem_diameter+0.1),
-    section(-58.5,leg_pivot_z+0.5,leg_stem_diameter*1.06,leg_stem_diameter*1.2),
+    section(leg_flange_front_y+0.2,leg_pivot_z,leg_stem_diameter,leg_stem_diameter+0.1),
+    section(-61.0,leg_pivot_z,leg_stem_diameter,leg_stem_diameter+0.1),
     section(shoe_back+6,shoe_z-5.0,leg_stem_diameter*1.38,leg_stem_diameter*1.65),
-    section(shoe_back+1,shoe_z-1.5,shoe_width*0.82,shoe_height*0.84),
-    section(shoe_back-4,shoe_z,shoe_width,shoe_height),
-    section(shoe_front+shoe_edge_round,shoe_z,shoe_width,shoe_height),
-    section(shoe_front,shoe_z,shoe_width-shoe_edge_round*2,shoe_height-shoe_edge_round*2),
+    section(shoe_back+1,shoe_z-3.0,shoe_width*0.70,shoe_height*0.72),
+    section(shoe_back-4,shoe_z-1.5,shoe_width*0.82,shoe_height*0.84),
+    section(shoe_back-8,shoe_z-0.7,shoe_width*0.92,shoe_height*0.94),
+    section(shoe_front+2.0,shoe_z,shoe_width*0.998,shoe_height*0.998),
+    section(shoe_front,shoe_z,shoe_width,shoe_height),
 ]
 boot=loft(sections=sections,ruled=False)
+# Clamp the smooth transition to the outsole capsule, eliminating spline overshoot.
+outsole_envelope=extrude(section(-52.0,shoe_z,shoe_width,shoe_height),amount=40)
+boot=boot & outsole_envelope
+# The root follows the collar underside; remove the loft curl below its 5 mm datum.
+root_underside=Pos(leg_x,-58.5,leg_pivot_z-leg_flange_diameter/2-25)*Box(shoe_width+4,13,50)
+boot=boot-root_underside
 for row in (-2,-1,0,1,2):
     tread_z=shoe_z+row*shoe_tread_pitch
     tread_len=shoe_tread_length*(1-(abs(row)/3)**2)
