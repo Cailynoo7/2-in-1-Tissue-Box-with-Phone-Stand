@@ -96,7 +96,7 @@
           "target": "face",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/face/000-face.py",
-          "sha256": "cfea7b8201c545c4859726f15b828827a8f8db6f4ea5d47746d3cd78fc550050"
+          "sha256": "c4439469b96737d9923b6cd6bb6f1c2af2f99e1621b0f00f5857860b6719d363"
         }
       ],
       "dependencies": []
@@ -124,7 +124,7 @@
           "target": "highlights",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/highlights/000-highlights.py",
-          "sha256": "9e1949350289be477f3c46b0bda8c2f97e1111ccdab2a6ed05c848c1c98da49b"
+          "sha256": "642a2cdd511cad8f2050af86ad37faf2a773ba46b74d6263a621aa5c9314aa71"
         }
       ],
       "dependencies": []
@@ -395,7 +395,7 @@
       "label": "Eyes smile and blush",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "4e725ea19994f3c346db0c8d2ce58b62c8578bf8c8c56050f257a8be2f053140",
+      "shapeHash": "35df24f13c33f29f9c870188708d6cc2501a4f458ec9f8feba806930d3edcb12",
       "transform": {
         "positionMm": [
           0,
@@ -449,7 +449,7 @@
       "label": "Eye highlights",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "ea80b5f9297af9b2eaa08557df8bc03115964d3a39cbbff08b4614d20f11a41c",
+      "shapeHash": "664395ce426534578f213a3325aa02d2271ca23f27447a9c9f672386c9a4f28b",
       "transform": {
         "positionMm": [
           0,
@@ -581,7 +581,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-10-02T00:31:05.785Z",
+  "updatedAt": "2026-10-02T00:37:40.875Z",
   "parameters": {
     "shell": {
       "shell_width": 170,
@@ -698,10 +698,11 @@
       "face_blush_mark_length": 3.1,
       "face_blush_mark_diameter": 0.9,
       "face_blush_mark_center_x": 28.5,
-      "face_blush_mark_z": 49.2,
+      "face_blush_mark_z": 52,
       "face_blush_mark_pitch": 3.4,
       "face_blush_mark_tilt": 35,
-      "face_blush_mark_row_slope": 0.3
+      "face_blush_mark_row_slope": 0.3,
+      "face_mouth_depth": 0.7
     },
     "cheeks": {
       "cheek_spacing": 57,
@@ -712,8 +713,8 @@
     },
     "highlights": {
       "highlight_diameter": 3.6,
-      "highlight_z": 61.8,
-      "highlight_offset": 18.1,
+      "highlight_z": 60.9,
+      "highlight_offset": 17.7,
       "highlight_relief": 0.3,
       "highlight_eye_spacing": 33
     },

@@ -1,6 +1,6 @@
 highlight_diameter=param("highlight_diameter",3.6)
-highlight_z=param("highlight_z",61.8)
-highlight_offset=param("highlight_offset",18.1)
+highlight_z=param("highlight_z",60.9)
+highlight_offset=param("highlight_offset",17.7)
 highlight_eye_spacing=param("highlight_eye_spacing",33.0)
 highlight_relief=param("highlight_relief",0.3)
 h1=Pos(-highlight_offset,-53.15,highlight_z)*Rot(90,0,0)*extrude(Circle(highlight_diameter/2),amount=highlight_relief)
