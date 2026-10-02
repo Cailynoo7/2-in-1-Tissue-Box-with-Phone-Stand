@@ -96,7 +96,7 @@
           "target": "face",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/face/000-face.py",
-          "sha256": "9bba1c6589b289a22e8ce6b0dbfb5a3c5e95946443c9745eb77721e125ea4e0f"
+          "sha256": "cfea7b8201c545c4859726f15b828827a8f8db6f4ea5d47746d3cd78fc550050"
         }
       ],
       "dependencies": []
@@ -110,7 +110,7 @@
           "target": "cheeks",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/cheeks/000-cheeks.py",
-          "sha256": "ab09790f68a0896d53f2eadbb4664287d559c921a4657567f5b2e27624d18ccd"
+          "sha256": "2c1daa7bf5a8f571fa846e8ba254962a2ea45ba4c8dd89bb0bf2e93fab3057d2"
         }
       ],
       "dependencies": []
@@ -124,7 +124,7 @@
           "target": "highlights",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/highlights/000-highlights.py",
-          "sha256": "043d928e922f418851468d39691be9a5f0129f608dc08abe5bfc79c469f7550c"
+          "sha256": "9e1949350289be477f3c46b0bda8c2f97e1111ccdab2a6ed05c848c1c98da49b"
         }
       ],
       "dependencies": []
@@ -395,7 +395,7 @@
       "label": "Eyes smile and blush",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "1df2f24c592fc50544b4638ba830a7ffe1b0b82fbad145a91f52995f581c3207",
+      "shapeHash": "4e725ea19994f3c346db0c8d2ce58b62c8578bf8c8c56050f257a8be2f053140",
       "transform": {
         "positionMm": [
           0,
@@ -422,7 +422,7 @@
       "label": "Pink cheeks",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "ff6d08a6daed766a1d1155d4a3d6b56e3dbc4f02d04847e3e8a333768d609ddb",
+      "shapeHash": "885cf2360e954a601514603d33a734bd4a58da063fd3210ce48b04618d3fe3d9",
       "transform": {
         "positionMm": [
           0,
@@ -449,7 +449,7 @@
       "label": "Eye highlights",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "cdf34b7ae0b866b7f360a95f649d2c51131bcb6139233d676771c7fc707c13d4",
+      "shapeHash": "ea80b5f9297af9b2eaa08557df8bc03115964d3a39cbbff08b4614d20f11a41c",
       "transform": {
         "positionMm": [
           0,
@@ -581,7 +581,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-10-02T00:27:48.463Z",
+  "updatedAt": "2026-10-02T00:31:05.785Z",
   "parameters": {
     "shell": {
       "shell_width": 170,
@@ -688,7 +688,7 @@
     },
     "face": {
       "face_eye_spacing": 33,
-      "face_eye_diameter": 8.8,
+      "face_eye_diameter": 10.56,
       "face_eye_z": 60,
       "face_mouth_width": 11,
       "face_mouth_z": 46,
@@ -696,20 +696,26 @@
       "face_relief": 0.65,
       "face_mouth_dip": 3,
       "face_blush_mark_length": 3.1,
-      "face_blush_mark_diameter": 0.9
+      "face_blush_mark_diameter": 0.9,
+      "face_blush_mark_center_x": 28.5,
+      "face_blush_mark_z": 49.2,
+      "face_blush_mark_pitch": 3.4,
+      "face_blush_mark_tilt": 35,
+      "face_blush_mark_row_slope": 0.3
     },
     "cheeks": {
       "cheek_spacing": 57,
-      "cheek_width": 19,
-      "cheek_height": 13,
+      "cheek_width": 18,
+      "cheek_height": 17,
       "cheek_z": 48,
       "cheek_relief": 0.45
     },
     "highlights": {
-      "highlight_diameter": 2.4,
-      "highlight_z": 61.3,
-      "highlight_offset": 14.8,
-      "highlight_relief": 0.3
+      "highlight_diameter": 3.6,
+      "highlight_z": 61.8,
+      "highlight_offset": 18.1,
+      "highlight_relief": 0.3,
+      "highlight_eye_spacing": 33
     },
     "speech": {
       "bubble_x": 39,
