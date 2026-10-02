@@ -1,5 +1,5 @@
 arm_length=param("right_arm_length",20.0)
-arm_forward=param("right_arm_forward",21.0)
+arm_forward=param("right_arm_forward",28.0)
 arm_diameter=param("right_arm_diameter",7.4)
 arm_ball_diameter=param("right_arm_ball_diameter",20.0)
 arm_pivot_diameter=param("right_arm_pivot_diameter",6.4)
@@ -25,25 +25,33 @@ groove_core=Pos(side*groove_center,0,arm_z)*Rot(0,90,0)*Cylinder(arm_groove_diam
 shaft=shaft-(groove_outer-groove_core)
 root_x=side*(wall_x+flange_gap+flange_thickness)
 bend_x=side*(wall_x+flange_gap+flange_thickness+arm_root_straight)
-ball_center=Vector(side*(wall_x+arm_length),-arm_forward,arm_z-arm_drop)
-tangent=Vector(side*0.24,-0.955,-0.16).normalized()
-end=ball_center-tangent*2.0
-control2=ball_center-tangent*12.0+Vector(0,0,arm_rise)
-root_edge=Line((root_x,0,arm_z),(bend_x,0,arm_z)).edges()[0]
-bend_edge=Bezier((bend_x,0,arm_z),(side*(wall_x+10.5),0,arm_z),control2,end).edges()[0]
-path=Wire([root_edge,bend_edge])
-profile=Plane(origin=(root_x,0,arm_z),x_dir=(0,1,0),z_dir=(side,0,0))*Circle(arm_diameter/2)
-curved=sweep(profile,path=path)
-arm=flange+shaft+curved
-arm.color=Color(0.96,0.95,0.87)
-ball=Pos(ball_center)*Sphere(arm_ball_diameter/2)
-ball.color=Color(0.96,0.76,0.83)
+collar_diameter=param("right_arm_collar_diameter",12.0)
+collar_thickness=param("right_arm_collar_thickness",3.0)
 socket_diameter=param("right_hand_socket_diameter",5.4)
 peg_diameter=param("right_hand_peg_diameter",5.0)
-peg=Plane(origin=ball_center-tangent*5.0,z_dir=tangent)*Cylinder(peg_diameter/2,12.0)
-peg=peg & (curved+ball)
-arm=(arm-ball)+peg
+radius=arm_length-(flange_gap+flange_thickness+arm_root_straight)
+ball_center=Vector(side*(wall_x+arm_length),-arm_forward,arm_z-arm_drop+arm_rise)
+travel=((arm_forward**2)+(arm_drop-arm_rise)**2)**0.5
+tangent=Vector(0,-arm_forward/travel,-(arm_drop-arm_rise)/travel)
+arc_start=Vector(bend_x,0,arm_z)
+arc_mid=arc_start+Vector(side*radius/(2**0.5),0,0)+tangent*radius*(1-1/(2**0.5))
+arc_end=arc_start+Vector(side*radius,0,0)+tangent*radius
+collar_center=ball_center-tangent*(arm_ball_diameter/2+collar_thickness/2-0.5)
+arm_end=collar_center-tangent*1.2
+root_edge=Line((root_x,0,arm_z),arc_start).edges()[0]
+quarter_edge=ThreePointArc(arc_start,arc_mid,arc_end).edges()[0]
+end_edge=Line(arc_end,arm_end).edges()[0]
+path=Wire([root_edge,quarter_edge,end_edge])
+profile=Plane(origin=(root_x,0,arm_z),x_dir=(0,1,0),z_dir=(side,0,0))*Circle(arm_diameter/2)
+curved=sweep(profile,path=path)
+collar=Plane(origin=collar_center,z_dir=tangent)*Cylinder(collar_diameter/2,collar_thickness)
+ball=Pos(ball_center)*Sphere(arm_ball_diameter/2)
+ball.color=Color(0.96,0.76,0.83)
+peg=Plane(origin=collar_center,z_dir=tangent)*Cylinder(peg_diameter/2,14.0)
+peg=peg & (curved+collar+ball)
+arm=(flange+shaft+curved+collar-ball)+peg
+arm.color=Color(0.96,0.95,0.87)
 publish("right_arm",arm,"Right curved arm",material="pla")
-socket=Plane(origin=ball_center-tangent*4.5,z_dir=tangent)*Cylinder(socket_diameter/2,11.0)
+socket=Plane(origin=ball_center-tangent*5.5,z_dir=tangent)*Cylinder(socket_diameter/2,11.0)
 ball=ball-socket
 publish("right_hand",ball,"Right pink hand",material="pla")
