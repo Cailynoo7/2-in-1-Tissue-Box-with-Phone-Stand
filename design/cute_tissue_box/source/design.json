@@ -26,7 +26,7 @@
           "target": "tray",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/tray/000-tray.py",
-          "sha256": "0cc29009f1998f958e6d48fc0f83e7db0494a67c6b22cf289292987eac28c236"
+          "sha256": "e0be7bf8df7a2ccc47fd7b15bae0a4fbe89b7de1a776a7a9c0b8c931dfdb2c92"
         }
       ],
       "dependencies": []
@@ -68,7 +68,7 @@
           "target": "left_leg",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/left_leg/000-left_leg.py",
-          "sha256": "2eac9be60d10ed70e9de2fe3fe93c152c5bc79be759b831b8de4d26f8888240f"
+          "sha256": "c8a2348577fa619796924bb7a008e8cf70cfb8d546f071ad1992920d8934bd01"
         }
       ],
       "dependencies": []
@@ -82,7 +82,7 @@
           "target": "right_leg",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/right_leg/000-right_leg.py",
-          "sha256": "c1d7bd0fc3544d94ff94ecbe89d7266bd793bfd4799ba7e50ea4e899aff071a1"
+          "sha256": "a7dbd52286299abdc160834ad1b7c01149fe426139bc42b2481448aff81805f1"
         }
       ],
       "dependencies": []
@@ -206,7 +206,7 @@
       "label": "Pink tray",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "2af0e787ce3b66758fdf7bbedf6a9ebcbdca0481dc884610eba5fa824b7c79a1",
+      "shapeHash": "9add4f8dbcf8b8054771367c034f7196e3b70ac9d61e7bdfd78c29672c540d30",
       "transform": {
         "positionMm": [
           0,
@@ -341,7 +341,7 @@
       "label": "Left phone shoe",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "54bc5592f9ce3782fe3dd7af1b3a293f58358eb0e3ee1e37e8964526cef33d70",
+      "shapeHash": "a8f280a250df1d3e97af54c764b7dd9596ad7e2ccbb08144a2c6e0e2d3fa4460",
       "transform": {
         "positionMm": [
           0,
@@ -368,7 +368,7 @@
       "label": "Right phone shoe",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "b24ab078e17a9f846639e46bb3253ef1c22f2cae5a880b5a149980e522ae09a6",
+      "shapeHash": "88f21cf882f3f151ba0bef37e80e20cc8021af5840dd6775c4a6ece47e75fbae",
       "transform": {
         "positionMm": [
           0,
@@ -581,7 +581,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-09-30T14:16:39.148Z",
+  "updatedAt": "2026-10-02T00:11:56.223Z",
   "parameters": {
     "shell": {
       "shell_width": 170,
@@ -615,7 +615,8 @@
       "leg_socket_z": 13,
       "tray_lip_height": 7,
       "tray_lip_clearance": 0.3,
-      "tray_bottom_edge_radius": 5
+      "tray_bottom_edge_radius": 22,
+      "leg_socket_cut_length": 12
     },
     "left_arm": {
       "left_arm_length": 22,
@@ -661,7 +662,8 @@
       "left_leg_tread_pitch": 6.6,
       "left_leg_tread_width": 2.3,
       "left_leg_tread_depth": 0.9,
-      "left_leg_tread_length": 22
+      "left_leg_tread_length": 22,
+      "left_leg_pivot_length": 8
     },
     "right_leg": {
       "right_leg_x": 44,
@@ -675,7 +677,8 @@
       "right_leg_tread_pitch": 6.6,
       "right_leg_tread_width": 2.3,
       "right_leg_tread_depth": 0.9,
-      "right_leg_tread_length": 22
+      "right_leg_tread_length": 22,
+      "right_leg_pivot_length": 8
     },
     "face": {
       "face_eye_spacing": 33,

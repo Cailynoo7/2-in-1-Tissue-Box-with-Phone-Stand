@@ -5,7 +5,7 @@
   "tissue_pack_max": {"width": 155, "depth": 90, "height": 65, "source": "first-version default"},
   "shell_wall": {"nominal": 2.4, "source": "first-version default"},
   "tray_wall": {"nominal": 2.4, "source": "first-version default"},
-  "tray_bottom_edge_radius": {"nominal": 5.0, "source": "user requested rounded bottom; first-version modeled value"},
+  "tray_bottom_edge_radius": {"nominal": 22.0, "source": "user request: match the 22 mm top edge radius"},
   "lid_tray_clearance_per_side": {"nominal": 0.3, "source": "first-version default"},
   "arm_pivots": {"count": 2, "axis": "x", "socket_diameter": 7.0, "shaft_diameter": 6.4, "bearing_length": 4.8, "axial_flange_gap": 0.25, "retention": "PETG C-clips in shaft grooves, installed from inside the removable cover", "source": "user request; first-version fit dimensions"},
   "leg_pivots": {"count": 2, "axis": "y", "source": "user request"},
