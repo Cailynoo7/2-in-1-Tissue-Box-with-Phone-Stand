@@ -1,15 +1,126 @@
 {
   "units": "mm",
-  "body_envelope": {"width": 170, "depth": 105, "height_including_top_ball": 105, "source": "reference photo 4; projecting limbs excluded"},
+  "body_envelope": {
+    "width": 170,
+    "depth": 105,
+    "height_including_top_ball": 111.25,
+    "source": "user-requested 1.3x larger top ball moved up 4 mm; modeled result; projecting limbs excluded"
+  },
   "coordinate_system": "x width; y depth, front at negative y; z up",
-  "tissue_pack_max": {"width": 155, "depth": 90, "height": 65, "source": "first-version default"},
-  "shell_wall": {"nominal": 2.4, "source": "first-version default"},
-  "shell_roof_thickness": {"nominal": 2.4, "source": "user request: same thickness as shell side wall"},
-  "tray_wall": {"nominal": 2.4, "source": "first-version default"},
-  "tray_bottom_edge_radius": {"nominal": 22.0, "source": "user request: match the 22 mm top edge radius"},
-  "lid_tray_clearance_per_side": {"nominal": 0.3, "source": "first-version default"},
-  "arm_pivots": {"count": 2, "axis": "x", "socket_diameter": 7.0, "shaft_diameter": 6.4, "bearing_length": 4.8, "axial_flange_gap": 0.25, "retention": "PETG C-clips in shaft grooves, installed from inside the removable cover", "source": "user request; first-version fit dimensions"},
-  "leg_pivots": {"count": 2, "axis": "y", "socket_diameter": 7.0, "shaft_diameter": 6.4, "shaft_length": 17.3, "fixed_root_boss_diameter": 16.0, "fixed_root_boss_axial_length": 13.5, "shoe_to_boss_axial_gap": 0.25, "mount": "root boss integral with tray; shoe and shaft rotate independently", "retention": "PETG C-clips in shaft grooves, installed from inside the removable tray", "source": "user request; V1.9 assembly dimensions"},
-  "integrated_shoes": {"count": 2, "width": 38.0, "height": 50.0, "thickness": 13.8, "full_section_depth": 4.0, "leg_stem_diameter": 16.0, "instep_fullness": 0.16, "construction": "full capsule sole followed by fuller eased instep and shoulder; lower edge retains V1.9 easing; root meets fixed 16 mm boss", "source": "user request; V1.10 silhouette dimensions"},
-  "electrical": {"boards": [], "ports": [], "wires": []}
+  "tissue_pack_max": {
+    "width": 155,
+    "depth": 90,
+    "height": 65,
+    "suggested_center_y": 4.0,
+    "source": "first-version default; rearward offset for shortened leg retention"
+  },
+  "shell_wall": {
+    "nominal": 2.4,
+    "source": "first-version default"
+  },
+  "shell_roof_thickness": {
+    "nominal": 2.4,
+    "source": "user request: same thickness as shell side wall"
+  },
+  "tray_wall": {
+    "nominal": 2.4,
+    "source": "first-version default"
+  },
+  "tray_bottom_edge_radius": {
+    "nominal": 22.0,
+    "source": "user request: match the 22 mm top edge radius"
+  },
+  "lid_tray_clearance_per_side": {
+    "nominal": 0.3,
+    "source": "first-version default"
+  },
+  "arm_pivots": {
+    "count": 2,
+    "axis": "x",
+    "socket_diameter": 7.0,
+    "shaft_diameter": 6.4,
+    "bearing_length": 4.8,
+    "axial_flange_gap": 0.25,
+    "retention": "PETG C-clips in shaft grooves, installed from inside the removable cover",
+    "source": "user request; first-version fit dimensions"
+  },
+  "leg_pivots": {
+    "count": 2,
+    "axis": "y",
+    "socket_diameter": 7.0,
+    "shaft_diameter": 6.4,
+    "shaft_length": 14.8,
+    "fixed_root_boss_diameter": 16.0,
+    "root_cylinder_blank_length": 12.5,
+    "root_cylinder_trim": "subtract rounded tray exterior; retain only the outside portion down to its lowest contact with the tray",
+    "inner_bearing_diameter": 11.5,
+    "inner_bearing_end_y": -48.5,
+    "support_sleeve_diameter": 9.4,
+    "support_sleeve_end_y": -44.85,
+    "retaining_clip_diameter": 8.5,
+    "clip_center_y": -43.7,
+    "clip_relief_diameter": 9.5,
+    "shoe_to_boss_axial_gap": 0.25,
+    "mount": "exterior root collar integral with tray; short inner bearing and narrow sleeve support the shaft; shoe rotates independently",
+    "retention": "PETG C-clips in shaft grooves with local tray relief, installed from inside the removable tray",
+    "source": "user request; V1.13 exterior-only root cylinder"
+  },
+  "integrated_shoes": {
+    "count": 2,
+    "width": 34.2,
+    "height": 45.0,
+    "thickness": 12.42,
+    "full_section_depth": 3.6,
+    "outsole_front_edge_radius": 2.25,
+    "leg_stem_diameter": 16.0,
+    "instep_fullness": 0.16,
+    "construction": "90% capsule shoe with unchanged 16 mm stem and pivot; upright sole bottom at z=0 mm; five rounded raised treads retain 24.3 mm nominal length, increase to 3.105 mm width and protrude 0.455 mm",
+    "source": "user request: keep tread length, reduce raised thickness to 0.7x and widen to 1.5x; V1.21 model",
+    "shoe_center_z": 22.504871,
+    "tread_pitch": 5.94,
+    "tread_width": 3.105,
+    "tread_depth": 0.455,
+    "tread_length": 24.3,
+    "sole_lowest_z": 0.0,
+    "tread_relief_direction": "raised toward front, negative Y",
+    "tread_edge_radius": 0.25
+  },
+  "top_accent_ball": {
+    "diameter": 19.5,
+    "center_mm": [
+      52.0,
+      -19.0,
+      101.5
+    ],
+    "construction": "separate ball trimmed by outer shell Boolean; exposed portion only",
+    "source": "user: move 15 mm rearward from y=-34 mm"
+  },
+  "expression_edge_rounds": {
+    "eye": 0.48,
+    "eye_highlight": 0.2,
+    "cheek": 0.36,
+    "mouth_tip": 0.24,
+    "speech_bubble": 0.24,
+    "speech_tail": 0.08,
+    "oh_letters": 0.08,
+    "source": "user request; redesigned mouth permits 2x exposed mouth radius",
+    "mouth_construction": "symmetric circular centerline; round-ended planar offset, 0.7 mm Y extrusion and exposed front-rim fillet"
+  },
+  "expression": {
+    "eye_diameter": 12.672,
+    "cheek_width": 21.6,
+    "cheek_height": 20.4,
+    "cheek_spacing": 55.0,
+    "cheek_center_z": 49.3,
+    "eye_cheek_projection_overlap": "about 1.5 mm; cheek seated around eye by Boolean subtraction with 0.05 mm relief",
+    "cheek_slash_center_z": 52.0,
+    "cheek_slash_arrangement": "three level slashes per cheek, mirrored about face center",
+    "mouth": "symmetric mirrored smile, 0.7 mm Y depth",
+    "source": "user request; V1.14 facial expression"
+  },
+  "electrical": {
+    "boards": [],
+    "ports": [],
+    "wires": []
+  }
 }
