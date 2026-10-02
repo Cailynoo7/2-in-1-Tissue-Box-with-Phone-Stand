@@ -40,7 +40,7 @@
           "target": "left_arm",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/left_arm/000-left_arm.py",
-          "sha256": "0c3190ff861cbcbac4826c4e765986f3d8d63063e5d6b698627d3ef3539335b6"
+          "sha256": "db02af43dafb45d4cae0230b07bd59a1d853e440fa1f01945fce59ab2493e879"
         }
       ],
       "dependencies": []
@@ -54,7 +54,7 @@
           "target": "right_arm",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/right_arm/000-right_arm.py",
-          "sha256": "0207cf97f88f8b1bedf175ffc2c478df258564051bca1d0e3a338f66f3d9cc7d"
+          "sha256": "7482bd03e49ecbff86f4b53e28e229274c6bf4d27bd3af9ca289f22157a5602e"
         }
       ],
       "dependencies": []
@@ -233,7 +233,7 @@
       "label": "Left curved arm",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "f144c0a4045db319fb08c208c021ebf0a4c1b3c03f90a16a0b2e5b53a912716e",
+      "shapeHash": "c946ba753d37d9aa8f260033177f0ea3711aee35a34791c0e2bb26eb94081fef",
       "transform": {
         "positionMm": [
           0,
@@ -287,7 +287,7 @@
       "label": "Right curved arm",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "725ae4ba28710fd8876ddd48d26380297d5087ae98492f395ee878b3246140f8",
+      "shapeHash": "ceaad95650beb65702997e8e27bbb29538e8ac007b1148f6447aae3aff463102",
       "transform": {
         "positionMm": [
           0,
@@ -581,7 +581,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-10-02T00:15:44.913Z",
+  "updatedAt": "2026-10-02T00:25:48.384Z",
   "parameters": {
     "shell": {
       "shell_width": 170,
@@ -634,7 +634,8 @@
       "left_hand_peg_diameter": 5,
       "left_arm_forward": 28,
       "left_arm_collar_diameter": 12,
-      "left_arm_collar_thickness": 3
+      "left_arm_collar_thickness": 3,
+      "left_arm_seat_clearance": 0.15
     },
     "right_arm": {
       "right_arm_length": 22,
@@ -652,7 +653,8 @@
       "right_hand_peg_diameter": 5,
       "right_arm_forward": 28,
       "right_arm_collar_diameter": 12,
-      "right_arm_collar_thickness": 3
+      "right_arm_collar_thickness": 3,
+      "right_arm_seat_clearance": 0.15
     },
     "left_leg": {
       "left_leg_x": -44,
