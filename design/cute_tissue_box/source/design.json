@@ -12,7 +12,7 @@
           "target": "shell",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/shell/000-shell.py",
-          "sha256": "0325d32140351172e5d497e2dad1a8ed0f796f35d55b3f13d0bec0749586082c"
+          "sha256": "14258f5afe1b0a2516ade56fe6d54223838b51d598c51e6029c120c93aa00ba8"
         }
       ],
       "dependencies": []
@@ -179,7 +179,7 @@
       "label": "Cream shell",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "d22f3c823321a4b6f5799521ec97d709e604275f91c0dc06feb3218aaf73c43e",
+      "shapeHash": "d13c7c3b58fd0f333d547b2385557633a09f97cbff4d65d795048a8a14c6acc7",
       "transform": {
         "positionMm": [
           0,
@@ -581,7 +581,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-10-02T00:25:48.384Z",
+  "updatedAt": "2026-10-02T00:27:48.463Z",
   "parameters": {
     "shell": {
       "shell_width": 170,
@@ -591,7 +591,7 @@
       "shell_wall": 2.4,
       "shell_corner_radius": 28.5,
       "shell_roof_radius": 22,
-      "shell_roof_thickness": 17,
+      "shell_roof_thickness": 2.4,
       "slot_length": 74,
       "slot_width": 18,
       "slot_y": 0,

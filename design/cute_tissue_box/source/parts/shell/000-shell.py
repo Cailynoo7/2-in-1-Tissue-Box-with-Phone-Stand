@@ -5,7 +5,7 @@ shell_bottom=param("shell_bottom",23.0)
 shell_wall=param("shell_wall",2.4)
 shell_corner_radius=param("shell_corner_radius",28.5)
 shell_roof_radius=param("shell_roof_radius",22.0)
-shell_roof_thickness=param("shell_roof_thickness",17.0)
+shell_roof_thickness=param("shell_roof_thickness",2.4)
 slot_length=param("slot_length",74.0)
 slot_width=param("slot_width",18.0)
 slot_y=param("slot_y",0.0)
@@ -20,6 +20,9 @@ outer=Pos(0,0,shell_bottom)*extrude(RectangleRounded(shell_width,shell_depth,she
 top_edges=[e for e in outer.edges() if e.bounding_box().min.Z>shell_bottom+shell_height-0.01]
 outer=fillet(top_edges,radius=shell_roof_radius)
 cavity=Pos(0,0,shell_bottom-2)*extrude(RectangleRounded(shell_width-2*shell_wall,shell_depth-2*shell_wall,shell_corner_radius-shell_wall),amount=shell_height-shell_roof_thickness+2)
+inner_top=shell_bottom+shell_height-shell_roof_thickness
+inner_top_edges=[e for e in cavity.edges() if e.bounding_box().min.Z>inner_top-0.01]
+cavity=fillet(inner_top_edges,radius=shell_roof_radius-shell_wall)
 shell=outer-cavity
 slot=Pos(0,slot_y,shell_bottom+shell_height-shell_roof_thickness-1)*extrude(SlotOverall(slot_length,slot_width),amount=shell_roof_thickness+3)
 shell=shell-slot
