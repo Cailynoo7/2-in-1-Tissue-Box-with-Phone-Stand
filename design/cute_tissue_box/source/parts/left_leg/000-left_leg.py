@@ -16,6 +16,7 @@ shoe_thickness=param("left_leg_shoe_thickness",13.8)
 shoe_z=param("left_leg_shoe_z",24.6)
 shoe_edge_round=param("left_leg_shoe_edge_round",2.5)
 shoe_plateau_depth=param("left_leg_shoe_plateau_depth",4.0)
+shoe_instep_fullness=param("left_leg_shoe_instep_fullness",0.16)
 shoe_tread_pitch=param("left_leg_tread_pitch",6.6)
 shoe_tread_width=param("left_leg_tread_width",2.3)
 shoe_tread_depth=param("left_leg_tread_depth",0.9)
@@ -41,8 +42,11 @@ for station in range(11):
     easing=u*u*(3-2*u)
     y=root_y+(heel_y-root_y)*u
     upper_easing=easing*easing/(easing*easing+(1-easing)*(1-easing))
-    width=leg_stem_diameter+(shoe_width-leg_stem_diameter)*upper_easing
-    top=root_top+(sole_top-root_top)*upper_easing
+    fullness_bump=16*u*u*(1-u)*(1-u)*(1-upper_easing)
+    width_easing=upper_easing+0.4*shoe_instep_fullness*fullness_bump
+    top_easing=upper_easing+shoe_instep_fullness*fullness_bump
+    width=leg_stem_diameter+(shoe_width-leg_stem_diameter)*width_easing
+    top=root_top+(sole_top-root_top)*top_easing
     bottom=root_bottom+(sole_bottom-root_bottom)*easing
     sections.append(section(y,(top+bottom)/2,width,top-bottom))
 sections.append(section(shoe_front+shoe_plateau_depth/2,shoe_z,shoe_width,shoe_height))
