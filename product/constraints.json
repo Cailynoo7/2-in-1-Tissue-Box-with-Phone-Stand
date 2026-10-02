@@ -10,6 +10,6 @@
   "lid_tray_clearance_per_side": {"nominal": 0.3, "source": "first-version default"},
   "arm_pivots": {"count": 2, "axis": "x", "socket_diameter": 7.0, "shaft_diameter": 6.4, "bearing_length": 4.8, "axial_flange_gap": 0.25, "retention": "PETG C-clips in shaft grooves, installed from inside the removable cover", "source": "user request; first-version fit dimensions"},
   "leg_pivots": {"count": 2, "axis": "y", "socket_diameter": 7.0, "shaft_diameter": 6.4, "shaft_length": 13.8, "outer_flange_diameter": 16.0, "outer_flange_axial_length": 14.0, "retention": "PETG C-clips in shaft grooves, installed from inside the removable tray", "source": "user request; V1.7 fit dimensions"},
-  "integrated_shoes": {"count": 2, "width": 38.0, "height": 50.0, "thickness": 13.8, "leg_stem_diameter": 16.0, "construction": "smooth loft bounded by maximum capsule outsole section", "root_flange_to_tray_gap": 0.25, "source": "user request; V1.7 fit dimensions"},
+  "integrated_shoes": {"count": 2, "width": 38.0, "height": 50.0, "thickness": 13.8, "full_section_depth": 4.0, "leg_stem_diameter": 16.0, "construction": "full capsule sole followed by smooth asymmetric upper-edge-dominant taper to concentric leg root", "root_flange_to_tray_gap": 0.25, "source": "user request; V1.8 silhouette dimensions"},
   "electrical": {"boards": [], "ports": [], "wires": []}
 }

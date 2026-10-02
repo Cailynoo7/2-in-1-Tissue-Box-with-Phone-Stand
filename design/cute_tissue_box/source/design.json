@@ -68,7 +68,7 @@
           "target": "left_leg",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/left_leg/000-left_leg.py",
-          "sha256": "79386358890d1ff16a4fe927e1b60b13f0c73b6e13390e347e8de4a82e255c75"
+          "sha256": "cbaeff7bfed03e475171bb8d301d7bc92f5cce35b24f1cf1c29bda00ada111e7"
         }
       ],
       "dependencies": []
@@ -82,7 +82,7 @@
           "target": "right_leg",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/right_leg/000-right_leg.py",
-          "sha256": "0c5ef708a2978eb16b6e01a96935872adaf958ed46b48fc35230168aa378ef53"
+          "sha256": "38597609a14d78e9b2638a16268cef298a63d25fa64b39ea1d807add17829c58"
         }
       ],
       "dependencies": []
@@ -369,7 +369,7 @@
       "label": "Left integrated phone shoe",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "95eda0a793a33b3dd79e29d02d2b763c86c62a5b48496f102932b790dc4275c6",
+      "shapeHash": "5d580803eb79a1c65bcb4b8d36d2c5d1b69baf408550e659169210aad2850c73",
       "transform": {
         "positionMm": [
           0,
@@ -396,7 +396,7 @@
       "label": "Right integrated phone shoe",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "c08298c77ca29520856b530c21658c81aa63c1679f89074318cb317aa89f8d27",
+      "shapeHash": "583e83a78ac8b68f4c1e76ed7be218f07c5751ad36bd656489d332c304ff3b79",
       "transform": {
         "positionMm": [
           0,
@@ -663,7 +663,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-10-02T01:43:19.568Z",
+  "updatedAt": "2026-10-02T01:49:49.437Z",
   "parameters": {
     "shell": {
       "shell_width": 170,
@@ -764,7 +764,8 @@
       "left_leg_groove_y": -41.2,
       "left_leg_shoe_edge_round": 2.5,
       "left_leg_flange_front_y": -56,
-      "left_leg_root_clearance": 0.25
+      "left_leg_root_clearance": 0.25,
+      "left_leg_shoe_plateau_depth": 4
     },
     "right_leg": {
       "right_leg_x": 44,
@@ -789,7 +790,8 @@
       "right_leg_groove_y": -41.2,
       "right_leg_shoe_edge_round": 2.5,
       "right_leg_flange_front_y": -56,
-      "right_leg_root_clearance": 0.25
+      "right_leg_root_clearance": 0.25,
+      "right_leg_shoe_plateau_depth": 4
     },
     "face": {
       "face_eye_spacing": 33,
