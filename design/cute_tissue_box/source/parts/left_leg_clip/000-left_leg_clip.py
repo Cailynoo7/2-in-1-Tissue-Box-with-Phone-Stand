@@ -1,0 +1,13 @@
+clip_outer_diameter=param("left_leg_clip_outer_diameter",10.2)
+clip_inner_diameter=param("left_leg_clip_inner_diameter",5.2)
+clip_thickness=param("left_leg_clip_thickness",1.5)
+clip_opening=param("left_leg_clip_opening",4.4)
+clip_x=param("left_leg_clip_x",-44)
+clip_y=param("left_leg_clip_y",-41.2)
+clip_z=param("left_leg_clip_z",13.0)
+clip=Pos(clip_x,clip_y,clip_z)*Rot(90,0,0)*Cylinder(clip_outer_diameter/2,clip_thickness)
+bore=Pos(clip_x,clip_y,clip_z)*Rot(90,0,0)*Cylinder(clip_inner_diameter/2,clip_thickness+0.4)
+mouth=Pos(clip_x,clip_y,clip_z+clip_outer_diameter/2)*Box(clip_opening,clip_thickness+0.6,clip_outer_diameter)
+clip=clip-bore-mouth
+clip.color=Color(0.96,0.76,0.83)
+publish("left_leg_clip",clip,"left leg retaining clip",material="petg")

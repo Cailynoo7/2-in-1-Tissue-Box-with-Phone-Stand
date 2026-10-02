@@ -1,26 +1,49 @@
 leg_x=param("left_leg_x",-44.0)
 leg_pivot_diameter=param("left_leg_pivot_diameter",6.4)
-leg_stem_diameter=param("left_leg_stem_diameter",9.0)
+leg_pivot_length=param("left_leg_pivot_length",13.8)
+leg_pivot_outer_y=param("left_leg_pivot_outer_y",-53.0)
+leg_pivot_z=param("left_leg_pivot_z",13.0)
+leg_flange_diameter=param("left_leg_flange_diameter",16.0)
+leg_flange_thickness=param("left_leg_flange_thickness",3.5)
+leg_groove_diameter=param("left_leg_groove_diameter",5.0)
+leg_groove_width=param("left_leg_groove_width",1.7)
+leg_groove_y=param("left_leg_groove_y",-41.2)
+leg_stem_diameter=param("left_leg_stem_diameter",14.0)
 leg_extension=param("left_leg_extension",19.0)
-shoe_width=param("left_leg_shoe_width",29.0)
-shoe_height=param("left_leg_shoe_height",40.0)
-shoe_thickness=param("left_leg_shoe_thickness",6.0)
-shoe_z=param("left_leg_shoe_z",20.0)
+shoe_width=param("left_leg_shoe_width",31.0)
+shoe_height=param("left_leg_shoe_height",42.0)
+shoe_thickness=param("left_leg_shoe_thickness",11.0)
+shoe_z=param("left_leg_shoe_z",21.0)
+shoe_edge_round=param("left_leg_shoe_edge_round",2.5)
 shoe_tread_pitch=param("left_leg_tread_pitch",6.6)
-shoe_tread_width=param("left_leg_tread_width",1.5)
+shoe_tread_width=param("left_leg_tread_width",2.3)
 shoe_tread_depth=param("left_leg_tread_depth",0.9)
 shoe_tread_length=param("left_leg_tread_length",22.0)
-leg_pivot_length=param("left_leg_pivot_length",8.0)
-pivot=Pos(leg_x,-51.0,13)*Rot(90,0,0)*Cylinder(leg_pivot_diameter/2,leg_pivot_length)
-stem=Pos(leg_x,-54.5-leg_extension/2,13)*Rot(90,0,0)*Cylinder(leg_stem_diameter/2,leg_extension)
-heel=Pos(leg_x,-54.5-leg_extension,shoe_z)*Sphere(leg_stem_diameter/2)
-shoe_front=-54.5-leg_extension-shoe_thickness
-shoe=Pos(leg_x,-54.5-leg_extension,shoe_z)*Rot(90,0,0)*extrude(Ellipse(shoe_width/2,shoe_height/2),amount=shoe_thickness)
+pivot=Pos(leg_x,leg_pivot_outer_y+leg_pivot_length/2,leg_pivot_z)*Rot(90,0,0)*Cylinder(leg_pivot_diameter/2,leg_pivot_length)
+groove_outer=Pos(leg_x,leg_groove_y,leg_pivot_z)*Rot(90,0,0)*Cylinder(leg_pivot_diameter/2,leg_groove_width)
+groove_core=Pos(leg_x,leg_groove_y,leg_pivot_z)*Rot(90,0,0)*Cylinder(leg_groove_diameter/2,leg_groove_width+0.2)
+pivot=pivot-(groove_outer-groove_core)
+flange_center_y=leg_pivot_outer_y+0.2-leg_flange_thickness/2
+flange=Pos(leg_x,flange_center_y,leg_pivot_z)*Rot(90,0,0)*Cylinder(leg_flange_diameter/2,leg_flange_thickness)
+shoe_back=-54.5-leg_extension
+shoe_front=shoe_back-shoe_thickness
+def section(y,z,rx,rz):
+    return Plane(origin=(leg_x,y,z),x_dir=(1,0,0),z_dir=(0,-1,0))*Ellipse(rx,rz)
+sections=[
+    section(-53.0,leg_pivot_z,leg_stem_diameter/2,leg_stem_diameter/2),
+    section(-58.5,leg_pivot_z+0.5,leg_stem_diameter*0.53,leg_stem_diameter*0.54),
+    section(shoe_back+6,shoe_z-4.5,leg_stem_diameter*0.66,leg_stem_diameter*0.72),
+    section(shoe_back+1,shoe_z-1,shoe_width*0.40,shoe_height*0.42),
+    section(shoe_back-2,shoe_z,shoe_width/2,shoe_height/2),
+    section(shoe_front+shoe_edge_round,shoe_z,shoe_width/2,shoe_height/2),
+    section(shoe_front,shoe_z,shoe_width/2-shoe_edge_round,shoe_height/2-shoe_edge_round),
+]
+boot=loft(sections=sections,ruled=False)
 for row in (-2,-1,0,1,2):
     tread_z=shoe_z+row*shoe_tread_pitch
     tread_len=shoe_tread_length*(1-(abs(row)/3)**2)
     cutter=Pos(leg_x,shoe_front+shoe_tread_depth,tread_z)*Rot(90,0,0)*extrude(SlotOverall(tread_len,shoe_tread_width),amount=shoe_tread_depth+0.5)
-    shoe=shoe-cutter
-leg=pivot+stem+heel+shoe
+    boot=boot-cutter
+leg=pivot+flange+boot
 leg.color=Color(0.94,0.94,0.91)
-publish("left_leg",leg,"Left phone shoe",material="pla")
+publish("left_leg",leg,"Left integrated phone shoe",material="pla")

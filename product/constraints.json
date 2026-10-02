@@ -9,6 +9,7 @@
   "tray_bottom_edge_radius": {"nominal": 22.0, "source": "user request: match the 22 mm top edge radius"},
   "lid_tray_clearance_per_side": {"nominal": 0.3, "source": "first-version default"},
   "arm_pivots": {"count": 2, "axis": "x", "socket_diameter": 7.0, "shaft_diameter": 6.4, "bearing_length": 4.8, "axial_flange_gap": 0.25, "retention": "PETG C-clips in shaft grooves, installed from inside the removable cover", "source": "user request; first-version fit dimensions"},
-  "leg_pivots": {"count": 2, "axis": "y", "source": "user request"},
+  "leg_pivots": {"count": 2, "axis": "y", "socket_diameter": 7.0, "shaft_diameter": 6.4, "shaft_length": 13.8, "outer_flange_diameter": 16.0, "retention": "PETG C-clips in shaft grooves, installed from inside the removable tray", "source": "user request; first-version fit dimensions"},
+  "integrated_shoes": {"count": 2, "width": 31.0, "height": 42.0, "thickness": 11.0, "leg_stem_diameter": 14.0, "construction": "continuous loft from leg root through shoe", "source": "user request; first-version dimensions"},
   "electrical": {"boards": [], "ports": [], "wires": []}
 }

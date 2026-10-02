@@ -26,7 +26,7 @@
           "target": "tray",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/tray/000-tray.py",
-          "sha256": "e0be7bf8df7a2ccc47fd7b15bae0a4fbe89b7de1a776a7a9c0b8c931dfdb2c92"
+          "sha256": "afe9e9f0dfebbffa46385210d2751c7cc0be8ea3c1bca872203c6021c9a145e8"
         }
       ],
       "dependencies": []
@@ -68,7 +68,7 @@
           "target": "left_leg",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/left_leg/000-left_leg.py",
-          "sha256": "c8a2348577fa619796924bb7a008e8cf70cfb8d546f071ad1992920d8934bd01"
+          "sha256": "14c044a1ce5dc4b774a335ce702835eb01ec64876bf4026712b4d331357b75e5"
         }
       ],
       "dependencies": []
@@ -82,7 +82,7 @@
           "target": "right_leg",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/right_leg/000-right_leg.py",
-          "sha256": "a7dbd52286299abdc160834ad1b7c01149fe426139bc42b2481448aff81805f1"
+          "sha256": "93448c1804a7032d1585e4b2f699cc8f5fe6df63346913f7ba318ea21bf80642"
         }
       ],
       "dependencies": []
@@ -170,6 +170,34 @@
         }
       ],
       "dependencies": []
+    },
+    {
+      "id": "left_leg_clip",
+      "label": "left_leg_clip",
+      "cells": [
+        {
+          "id": "left_leg_clip",
+          "target": "left_leg_clip",
+          "order": 0,
+          "path": "design/cute_tissue_box/source/parts/left_leg_clip/000-left_leg_clip.py",
+          "sha256": "e7b961844acbdb13c68f987645cd50d496cfea24da2b5869bf8bedf0d957a25a"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "right_leg_clip",
+      "label": "right_leg_clip",
+      "cells": [
+        {
+          "id": "right_leg_clip",
+          "target": "right_leg_clip",
+          "order": 0,
+          "path": "design/cute_tissue_box/source/parts/right_leg_clip/000-right_leg_clip.py",
+          "sha256": "47e79ccacb175e37a0334f062a73cfac99d53ed39b662c35dc2a553f2546b7b6"
+        }
+      ],
+      "dependencies": []
     }
   ],
   "objects": [
@@ -206,7 +234,7 @@
       "label": "Pink tray",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "9add4f8dbcf8b8054771367c034f7196e3b70ac9d61e7bdfd78c29672c540d30",
+      "shapeHash": "a8e5902d720c686333130735a595d345c786fdd1c9fc1336e086284dcb08912f",
       "transform": {
         "positionMm": [
           0,
@@ -338,10 +366,10 @@
     {
       "id": "left_leg",
       "target": "left_leg",
-      "label": "Left phone shoe",
+      "label": "Left integrated phone shoe",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "a8f280a250df1d3e97af54c764b7dd9596ad7e2ccbb08144a2c6e0e2d3fa4460",
+      "shapeHash": "49d639cda935922310e5c9ea63b96e8d4179d2c2456958bb7d07b3b93208b9c7",
       "transform": {
         "positionMm": [
           0,
@@ -365,10 +393,10 @@
     {
       "id": "right_leg",
       "target": "right_leg",
-      "label": "Right phone shoe",
+      "label": "Right integrated phone shoe",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "88f21cf882f3f151ba0bef37e80e20cc8021af5840dd6775c4a6ece47e75fbae",
+      "shapeHash": "d1c50b9989516823fceb51941b7a81c2e7b43f5eef267446885ade33cc98c7b4",
       "transform": {
         "positionMm": [
           0,
@@ -577,11 +605,65 @@
         ]
       },
       "datums": []
+    },
+    {
+      "id": "left_leg_clip",
+      "target": "left_leg_clip",
+      "label": "left leg retaining clip",
+      "material": "petg",
+      "kind": "generated",
+      "shapeHash": "9c1abd7ceca18659965ef0cc6468491e615ad6c6d7447460a34be0fb778ac5bb",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "right_leg_clip",
+      "target": "right_leg_clip",
+      "label": "right leg retaining clip",
+      "material": "petg",
+      "kind": "generated",
+      "shapeHash": "f890cd68cd959fc5af9f2ec41e5e88f253d5fcc6be7d4f6ad778d2268eb18110",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
     }
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-10-02T00:37:40.875Z",
+  "updatedAt": "2026-10-02T01:09:46.660Z",
   "parameters": {
     "shell": {
       "shell_width": 170,
@@ -616,7 +698,10 @@
       "tray_lip_height": 7,
       "tray_lip_clearance": 0.3,
       "tray_bottom_edge_radius": 22,
-      "leg_socket_cut_length": 12
+      "leg_socket_cut_length": 16,
+      "leg_bearing_diameter": 11.5,
+      "leg_bearing_inner_y": -42.5,
+      "leg_bearing_length": 12
     },
     "left_arm": {
       "left_arm_length": 22,
@@ -659,32 +744,48 @@
     "left_leg": {
       "left_leg_x": -44,
       "left_leg_pivot_diameter": 6.4,
-      "left_leg_stem_diameter": 9,
+      "left_leg_stem_diameter": 14,
       "left_leg_extension": 19,
-      "left_leg_shoe_width": 29,
-      "left_leg_shoe_height": 40,
-      "left_leg_shoe_thickness": 6,
-      "left_leg_shoe_z": 20,
+      "left_leg_shoe_width": 31,
+      "left_leg_shoe_height": 42,
+      "left_leg_shoe_thickness": 11,
+      "left_leg_shoe_z": 21,
       "left_leg_tread_pitch": 6.6,
       "left_leg_tread_width": 2.3,
       "left_leg_tread_depth": 0.9,
       "left_leg_tread_length": 22,
-      "left_leg_pivot_length": 8
+      "left_leg_pivot_length": 13.8,
+      "left_leg_pivot_outer_y": -53,
+      "left_leg_pivot_z": 13,
+      "left_leg_flange_diameter": 16,
+      "left_leg_flange_thickness": 3.5,
+      "left_leg_groove_diameter": 5,
+      "left_leg_groove_width": 1.7,
+      "left_leg_groove_y": -41.2,
+      "left_leg_shoe_edge_round": 2.5
     },
     "right_leg": {
       "right_leg_x": 44,
       "right_leg_pivot_diameter": 6.4,
-      "right_leg_stem_diameter": 9,
+      "right_leg_stem_diameter": 14,
       "right_leg_extension": 19,
-      "right_leg_shoe_width": 29,
-      "right_leg_shoe_height": 40,
-      "right_leg_shoe_thickness": 6,
-      "right_leg_shoe_z": 20,
+      "right_leg_shoe_width": 31,
+      "right_leg_shoe_height": 42,
+      "right_leg_shoe_thickness": 11,
+      "right_leg_shoe_z": 21,
       "right_leg_tread_pitch": 6.6,
       "right_leg_tread_width": 2.3,
       "right_leg_tread_depth": 0.9,
       "right_leg_tread_length": 22,
-      "right_leg_pivot_length": 8
+      "right_leg_pivot_length": 13.8,
+      "right_leg_pivot_outer_y": -53,
+      "right_leg_pivot_z": 13,
+      "right_leg_flange_diameter": 16,
+      "right_leg_flange_thickness": 3.5,
+      "right_leg_groove_diameter": 5,
+      "right_leg_groove_width": 1.7,
+      "right_leg_groove_y": -41.2,
+      "right_leg_shoe_edge_round": 2.5
     },
     "face": {
       "face_eye_spacing": 33,
@@ -741,6 +842,24 @@
       "right_clip_opening": 4.4,
       "right_clip_x": 78.8,
       "right_clip_z": 54
+    },
+    "left_leg_clip": {
+      "left_leg_clip_outer_diameter": 10.2,
+      "left_leg_clip_inner_diameter": 5.2,
+      "left_leg_clip_thickness": 1.5,
+      "left_leg_clip_opening": 4.4,
+      "left_leg_clip_x": -44,
+      "left_leg_clip_y": -41.2,
+      "left_leg_clip_z": 13
+    },
+    "right_leg_clip": {
+      "right_leg_clip_outer_diameter": 10.2,
+      "right_leg_clip_inner_diameter": 5.2,
+      "right_leg_clip_thickness": 1.5,
+      "right_leg_clip_opening": 4.4,
+      "right_leg_clip_x": 44,
+      "right_leg_clip_y": -41.2,
+      "right_leg_clip_z": 13
     }
   }
 }
