@@ -12,11 +12,17 @@ leg_socket_cut_length=param("leg_socket_cut_length",16.0)
 leg_bearing_diameter=param("leg_bearing_diameter",11.5)
 leg_bearing_inner_y=param("leg_bearing_inner_y",-42.5)
 leg_bearing_length=param("leg_bearing_length",12.0)
+leg_root_collar_diameter=param("leg_root_collar_diameter",16.0)
+leg_root_collar_front_y=param("leg_root_collar_front_y",-56.0)
+leg_root_collar_length=param("leg_root_collar_length",13.5)
 tray_lip_height=param("tray_lip_height",7.0)
 tray_lip_clearance=param("tray_lip_clearance",0.3)
 outer=extrude(RectangleRounded(tray_width,tray_depth,tray_corner_radius),amount=tray_height)
 bottom_edges=[e for e in outer.edges() if e.bounding_box().max.Z<0.01]
 outer=fillet(bottom_edges,radius=tray_bottom_edge_radius)
+for x in (-leg_socket_spacing/2,leg_socket_spacing/2):
+    root_collar=Pos(x,leg_root_collar_front_y+leg_root_collar_length/2,leg_socket_z)*Rot(90,0,0)*Cylinder(leg_root_collar_diameter/2,leg_root_collar_length)
+    outer=outer+root_collar
 inner=Pos(0,0,tray_floor)*extrude(RectangleRounded(tray_width-2*tray_wall,tray_depth-2*tray_wall,tray_corner_radius-tray_wall),amount=tray_height+1)
 inner_bottom_edges=[e for e in inner.edges() if abs(e.bounding_box().max.Z-tray_floor)<0.01]
 inner=fillet(inner_bottom_edges,radius=tray_bottom_edge_radius-tray_wall)
