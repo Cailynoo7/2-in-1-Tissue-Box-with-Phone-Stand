@@ -68,7 +68,7 @@
           "target": "left_leg",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/left_leg/000-left_leg.py",
-          "sha256": "14c044a1ce5dc4b774a335ce702835eb01ec64876bf4026712b4d331357b75e5"
+          "sha256": "131ba913518411864797a18eac93b0c79b04c048079bac8b04a984fa4c353d1d"
         }
       ],
       "dependencies": []
@@ -82,7 +82,7 @@
           "target": "right_leg",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/right_leg/000-right_leg.py",
-          "sha256": "93448c1804a7032d1585e4b2f699cc8f5fe6df63346913f7ba318ea21bf80642"
+          "sha256": "ae8d5820216838a3ff6883cb86d2ebd1fbc03dcbc766cc7951eab25bbd1d6899"
         }
       ],
       "dependencies": []
@@ -369,7 +369,7 @@
       "label": "Left integrated phone shoe",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "49d639cda935922310e5c9ea63b96e8d4179d2c2456958bb7d07b3b93208b9c7",
+      "shapeHash": "c4e60bf980cdd2b78d27f0fb547b7c9591286d0c29926fcc141462dbc60c9a5d",
       "transform": {
         "positionMm": [
           0,
@@ -396,7 +396,7 @@
       "label": "Right integrated phone shoe",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "d1c50b9989516823fceb51941b7a81c2e7b43f5eef267446885ade33cc98c7b4",
+      "shapeHash": "85956470e7e039f72b8bf6567ae8dbd5ff4b36f4f073063a4317eae5ac28e97d",
       "transform": {
         "positionMm": [
           0,
@@ -663,7 +663,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-10-02T01:09:46.660Z",
+  "updatedAt": "2026-10-02T01:23:01.260Z",
   "parameters": {
     "shell": {
       "shell_width": 170,
@@ -746,46 +746,50 @@
       "left_leg_pivot_diameter": 6.4,
       "left_leg_stem_diameter": 14,
       "left_leg_extension": 19,
-      "left_leg_shoe_width": 31,
-      "left_leg_shoe_height": 42,
-      "left_leg_shoe_thickness": 11,
-      "left_leg_shoe_z": 21,
+      "left_leg_shoe_width": 38,
+      "left_leg_shoe_height": 50,
+      "left_leg_shoe_thickness": 13.8,
+      "left_leg_shoe_z": 24.6,
       "left_leg_tread_pitch": 6.6,
       "left_leg_tread_width": 2.3,
       "left_leg_tread_depth": 0.9,
-      "left_leg_tread_length": 22,
+      "left_leg_tread_length": 27,
       "left_leg_pivot_length": 13.8,
       "left_leg_pivot_outer_y": -53,
       "left_leg_pivot_z": 13,
       "left_leg_flange_diameter": 16,
-      "left_leg_flange_thickness": 3.5,
+      "left_leg_flange_thickness": 6,
       "left_leg_groove_diameter": 5,
       "left_leg_groove_width": 1.7,
       "left_leg_groove_y": -41.2,
-      "left_leg_shoe_edge_round": 2.5
+      "left_leg_shoe_edge_round": 2.5,
+      "left_leg_flange_front_y": -56,
+      "left_leg_root_clearance": 0.25
     },
     "right_leg": {
       "right_leg_x": 44,
       "right_leg_pivot_diameter": 6.4,
       "right_leg_stem_diameter": 14,
       "right_leg_extension": 19,
-      "right_leg_shoe_width": 31,
-      "right_leg_shoe_height": 42,
-      "right_leg_shoe_thickness": 11,
-      "right_leg_shoe_z": 21,
+      "right_leg_shoe_width": 38,
+      "right_leg_shoe_height": 50,
+      "right_leg_shoe_thickness": 13.8,
+      "right_leg_shoe_z": 24.6,
       "right_leg_tread_pitch": 6.6,
       "right_leg_tread_width": 2.3,
       "right_leg_tread_depth": 0.9,
-      "right_leg_tread_length": 22,
+      "right_leg_tread_length": 27,
       "right_leg_pivot_length": 13.8,
       "right_leg_pivot_outer_y": -53,
       "right_leg_pivot_z": 13,
       "right_leg_flange_diameter": 16,
-      "right_leg_flange_thickness": 3.5,
+      "right_leg_flange_thickness": 6,
       "right_leg_groove_diameter": 5,
       "right_leg_groove_width": 1.7,
       "right_leg_groove_y": -41.2,
-      "right_leg_shoe_edge_round": 2.5
+      "right_leg_shoe_edge_round": 2.5,
+      "right_leg_flange_front_y": -56,
+      "right_leg_root_clearance": 0.25
     },
     "face": {
       "face_eye_spacing": 33,
