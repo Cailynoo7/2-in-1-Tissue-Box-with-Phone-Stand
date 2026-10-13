@@ -96,7 +96,7 @@
           "target": "face",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/face/000-face.py",
-          "sha256": "5a29de044fb504b6fa5b27782ca60402dd003fb6fa33b43672b6dfdc153a76a2"
+          "sha256": "dbfb502844b37d96d778d56027a957b80298d2d393d1b2dddd5952344dec6cb1"
         }
       ],
       "dependencies": []
@@ -110,7 +110,7 @@
           "target": "cheeks",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/cheeks/000-cheeks.py",
-          "sha256": "40e3a25919125c19f156301115c8cbe007bc9d00edc10d69bd08a5bc8e66c8c6"
+          "sha256": "395cbadbcfb2d20d29f7acc0d3f8b32828a968fedaf536f1fd21b66ee6010f28"
         }
       ],
       "dependencies": []
@@ -450,34 +450,7 @@
       "label": "Eyes smile and blush",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "46ee89af3ea11b99275221dad577d8333ab24c928a3d43a2f0b62c9dc7292f77",
-      "transform": {
-        "positionMm": [
-          0,
-          0,
-          0
-        ],
-        "rotationDeg": [
-          0,
-          0,
-          0
-        ],
-        "rotationOrder": "XYZ",
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "datums": []
-    },
-    {
-      "id": "cheek_marks",
-      "target": "cheeks",
-      "label": "Cheek slashes",
-      "material": "pla",
-      "kind": "generated",
-      "shapeHash": "0b0880ed73e41c3d6fce228d002285add280a5df25521e566f73cdcdb8d9c340",
+      "shapeHash": "bb4299dc05935cbd6b2c40843cd4dd36c106f223f5a81d5f5a748cba03486367",
       "transform": {
         "positionMm": [
           0,
@@ -504,7 +477,34 @@
       "label": "Pink cheeks",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "deb7e6e9d560e2d9d94afc4ea7c464c18e23df1d95e58fe73e58adae95ae5ec2",
+      "shapeHash": "dc4abb01c4de2d4167139902d0b0a4e8808f0bb9f31838fc3317c6e249779083",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "cheek_marks",
+      "target": "cheeks",
+      "label": "Cheek slashes",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "a14096c4844ef3f3203c074296b3e95fc6c8e2f3f2c781d7116caea00dc85992",
       "transform": {
         "positionMm": [
           0,
@@ -531,7 +531,7 @@
       "label": "Eye highlights",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "9dc8d8d420a09875a132ff1eeb89514dc9e89cae98b962a43b1f6c900dbdb39e",
+      "shapeHash": "9c794149152543c86d5e414d19b37d2b158bb9b1e71bd6f1997577fa72cf7715",
       "transform": {
         "positionMm": [
           0,
@@ -585,7 +585,7 @@
       "label": "OH lettering",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "23d1830712dda6ae9323e4c4439fe1de3390eb9d7d5f30a9c9e261c8eeaaec3b",
+      "shapeHash": "a5ee34bd2d9db9ae0855bbedfd666fd54dc53316038c962e09f13d532be6d4cb",
       "transform": {
         "positionMm": [
           0,
@@ -717,7 +717,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-10-02T03:18:05.364Z",
+  "updatedAt": "2026-10-13T05:24:45.567Z",
   "parameters": {
     "shell": {
       "shell_width": 170,

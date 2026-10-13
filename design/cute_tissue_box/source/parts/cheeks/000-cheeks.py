@@ -30,7 +30,7 @@ for x in (-cheek_eye_spacing/2,cheek_eye_spacing/2):
     eye_seat=Pos(x,-52.45,cheek_eye_z)*Rot(90,0,0)*extrude(Circle(cheek_eye_diameter/2+cheek_eye_clearance),amount=cheek_relief+0.1)
     cheeks=cheeks-eye_seat
 cheeks=cheeks-marks
-cheeks.color=Color(0.97,0.58,0.68)
-marks.color=Color(0.04,0.04,0.04)
+cheeks.color=srgb("#f49ab1")
+marks.color=srgb("#101010")
 publish("cheeks",cheeks,"Pink cheeks",material="pla")
 publish("cheek_marks",marks,"Cheek slashes",material="pla")

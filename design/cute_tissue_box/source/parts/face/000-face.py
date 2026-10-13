@@ -23,5 +23,5 @@ smile=extrude(smile_section,amount=mouth_depth,dir=(0,-1,0))
 smile_front_edges=[e for e in smile.edges() if e.bounding_box().max.Y < -52.5-mouth_depth+0.001]
 smile=fillet(smile_front_edges,radius=mouth_tip_radius)
 black=left+right+smile
-black.color=Color(0.04,0.04,0.04)
+black.color=srgb("#101010")
 publish("face_black",black,"Eyes smile and blush",material="pla")
