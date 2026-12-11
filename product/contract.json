@@ -2,7 +2,7 @@
   "version": 2,
   "artifact_level": "assembly",
   "deliverable_intent": "visual_draft",
-  "summary": "First parametric 3D model of the reference tissue box with moving side arms and front phone-support legs.",
+  "summary": "Parametric tissue box model with rotating side arms and front phone-support legs.",
   "required_interfaces": [
     {"id": "tissue_fit", "kind": "internal_fit", "description": "Hold folded tissues under a removable top and feed them through the top slot", "source": "user_requested", "required": true},
     {"id": "rotating_attachments", "kind": "mechanical", "description": "Two side arms and two front legs rotate at their mounts", "source": "user_requested", "required": true}
@@ -14,6 +14,6 @@
     {"id": "photo_4", "source": "user_requested", "description": "170 × 105 × 105 mm overall dimensions", "path": "product/references/uploads/20260929T135910948Z-4-20260929214731-393-3.jpg"}
   ],
   "assembly_story": {"installation": "Place tissues in lower tray, lower shell onto tray, press arms and legs into pivot sockets", "maintenance": "Lift shell to refill tissues", "user_access": ["top tissue slot", "side arms", "front shoes", "lift-off shell"]},
-  "cad": {"requirement": "required", "designs": [{"role": "tissue_box", "design_id": "cute_tissue_box", "description": "Parametric mechanical tissue box assembly", "delivery_target": "visual_review", "required_formats": ["step"], "interface_ids": ["tissue_fit", "rotating_attachments"], "reference_ids": ["photo_1", "photo_2", "photo_3", "photo_4"]}]},
+  "cad": {"requirement": "required", "designs": [{"role": "tissue_box", "design_id": "cute_tissue_box", "description": "Parametric mechanical tissue box assembly", "delivery_target": "visual_review", "interface_ids": ["tissue_fit", "rotating_attachments"], "reference_ids": ["photo_1", "photo_2", "photo_3", "photo_4"]}]},
   "open_questions": []
 }

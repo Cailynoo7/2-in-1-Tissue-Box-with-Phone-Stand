@@ -1,0 +1,135 @@
+{
+  "designId": "cute_tissue_box",
+  "revision": "bfe0c286d8d387e531375c38a2e7444836c28fd6586e8899a940e27e57f11dc9",
+  "schemaVersion": 3,
+  "exportId": "export-108940a7e06bdb15a48ab03194022a72",
+  "generatedAt": "2026-12-11T08:39:11.429Z",
+  "designSha256": "ac5b1a41716f29e81360ef1005d999d8a2c60fb933fac5c3b4d03bc7c1a82bd2",
+  "role": "tissue_box",
+  "stateHash": "1598ca60b2ab38ab1faf49e8453959455aa9403e76c1dfddf70b9360b6788308",
+  "stateManifest": {
+    "schemaVersion": 5,
+    "designId": "cute_tissue_box",
+    "role": "tissue_box",
+    "design": {
+      "revision": "bfe0c286d8d387e531375c38a2e7444836c28fd6586e8899a940e27e57f11dc9",
+      "designSha256": "d9bca759a90907dbc4bb62e643398fe5a12d0bff0c11a2bdd5e0f48f2cd434ad",
+      "manifestSha256": "c94c8c17807ce2267f0d86343385f5ceb6c377b58d856dd75a511a8fe34d84aa",
+      "modelSha256": "5295401ec9f14585e6c752387ac4c86a6dd762d544c4437c9aa823c69933c0f3",
+      "pcbReleases": []
+    },
+    "brief": {
+      "path": "design/cute_tissue_box/README.md",
+      "sha256": "96d71ff8798e722adcdedcde6e8a0745f3baa2e26af17f189c97c6feb1180cbb"
+    },
+    "requirement": {
+      "artifactContractPath": "product/contract.json",
+      "artifactContractSha256": "7a838427de0b9d0846c99ec3064a36d3b04a12acdd54fc71a8338b27cc7805b3",
+      "designRequirementSha256": "f324cb1a0936c7e76d6ee5e3e15d3058da7c367957fdb83f2686025f1cf6c52d",
+      "inputs": [
+        {
+          "role": "external-reference",
+          "id": "photo_1",
+          "path": "product/references/uploads/20260929T135910948Z-1-20260929214733-395-3.jpg",
+          "sha256": "b47d7ca1eb4a6771a272a39669420bd4f5db99694b731ea12fbccd17be644e1c",
+          "sizeBytes": 144688
+        },
+        {
+          "role": "external-reference",
+          "id": "photo_2",
+          "path": "product/references/uploads/20260929T135910948Z-2-20260929214729-392-3.jpg",
+          "sha256": "002fbafc617d1b903e32cadf2a1ee5427043ba1075f56596944b4d885ed50815",
+          "sizeBytes": 139938
+        },
+        {
+          "role": "external-reference",
+          "id": "photo_3",
+          "path": "product/references/uploads/20260929T135910948Z-3-20260929214731-394-3.jpg",
+          "sha256": "617efb4fd5926d06cf75048389d70c60c558ac8eaffce23114141d64aa4872b0",
+          "sizeBytes": 141761
+        },
+        {
+          "role": "external-reference",
+          "id": "photo_4",
+          "path": "product/references/uploads/20260929T135910948Z-4-20260929214731-393-3.jpg",
+          "sha256": "c50555f84eade63a33c8fe0e6ce9f1d669b04fd2a2790d063696dd29e382fefe",
+          "sizeBytes": 85084
+        }
+      ]
+    },
+    "delivery": {
+      "target": "visual_review"
+    },
+    "stateHash": "1598ca60b2ab38ab1faf49e8453959455aa9403e76c1dfddf70b9360b6788308"
+  },
+  "buildArtifacts": {
+    "manifestSha256": "c94c8c17807ce2267f0d86343385f5ceb6c377b58d856dd75a511a8fe34d84aa",
+    "modelSha256": "5295401ec9f14585e6c752387ac4c86a6dd762d544c4437c9aa823c69933c0f3"
+  },
+  "exportAlgorithm": {
+    "version": 1,
+    "bootstrapSha256": "dba317f2afa23e3699d359bbe0ca32e3e1a86c064901cc6a844eac231d2e5559"
+  },
+  "sourceHashes": {
+    "cheeks/cheeks": "395cbadbcfb2d20d29f7acc0d3f8b32828a968fedaf536f1fd21b66ee6010f28",
+    "face/face": "dbfb502844b37d96d778d56027a957b80298d2d393d1b2dddd5952344dec6cb1",
+    "highlights/highlights": "bba081cc3523706047cce5ae622031cd7b12703653c851eb00803bca3359cc3c",
+    "left_arm/left_arm": "db02af43dafb45d4cae0230b07bd59a1d853e440fa1f01945fce59ab2493e879",
+    "left_clip/left_clip": "d7172fd48245f0d54a2071fcf9ee03fa074203f0b87496d91368b82bc96ea5e1",
+    "left_leg_clip/left_leg_clip": "f8c5884e2b83b485b2e91e53d6c1b13044b2e6f7e8b455a9a10a7da5f832e21e",
+    "left_leg/left_leg": "9e330ab6db990819484e8358c108dac71343ceab801fc2ff3f1b402497dfe7a1",
+    "right_arm/right_arm": "7482bd03e49ecbff86f4b53e28e229274c6bf4d27bd3af9ca289f22157a5602e",
+    "right_clip/right_clip": "8824624325123d39b4ec24023a1516de687716c204ed42759af1bc0891dbe1cf",
+    "right_leg_clip/right_leg_clip": "1474248c69f500b57939cfa26a2d87775095b1e8d34060a01b04dec66f3fd9fd",
+    "right_leg/right_leg": "7244938e987dc7af3c62bffb7b1222d5755394cf264d55f667580e83d00444fd",
+    "shell/shell": "92389aceffe92fa75360815840225c6d7a638688f1ea19963bae7138555ae2cb",
+    "speech/speech": "b52b41eaef3dc61c690895349e7c7e7cb85e364ba67ddf66507e2b051ecb34df",
+    "tray/tray": "479c9e4cc5a72a04628f5f12593482f95ed53a357d68d91a051618fed938f6c5"
+  },
+  "assetHashes": {},
+  "shapeHashes": {
+    "cheek_marks": "0612ae34f0e83fc8dcf1f47a1798f630ef949be15f568ab818b304e501472187",
+    "cheeks": "9569a0d1e17269b33931f87f98a5392f29c9e04ca89f7a0223b8565cf44f7241",
+    "eye_highlights": "705bd870ae6e86046d2b9479c9436375b0f7b8d61f2de621a7ab863a253d7a55",
+    "face_black": "8662f97c678b2fc7c4de4b0e977f0177149cf4da7d309d409dcdacbec76f34e4",
+    "left_arm": "d6254d7c103956cf6675dd865e27396a86886d2e3647d753200ee8d0bf972e94",
+    "left_clip": "273b69b87163b10461a29d85a12fe3afbf549b2cabf37064abc9a8e17bf59d1d",
+    "left_hand": "297da8e245a23807099611fac9cc0c15580e99af8b16f15665118eab3d7b1436",
+    "left_leg": "9668d7019a35462c3d05a77e458d20a35e5da1b17665cf96642024d7f31b8fd3",
+    "left_leg_clip": "edf76ac0d5fa8994751730d222334f87281dadebae9dd6c988285b5302f70df3",
+    "oh_bubble": "00a0ad227ae98a5ea53d25b7adb82d555535c471ad560e18b79aa4842654bb02",
+    "oh_letters": "c90a3b1173a1c2db19be091e249d28e66f6901fe1b0d4b5b420e580e205c2107",
+    "right_arm": "56e855a55c885cdf7a2d447bba71b13e303fcc0868c498f7e72862b22b4ab64e",
+    "right_clip": "d185f7e8ceb80ba230c4f01b45c32e33acb9154b59403890e70885cd1b0b148c",
+    "right_hand": "9093333c1c7891fe5a0ab5545dae1c8a154e474ccdfe7d7e56be09334946ad9f",
+    "right_leg": "a053e8e0f7634bbf972924f2e8619d81d4db8825e161b4060f529e568e7a748e",
+    "right_leg_clip": "9acd66381c4c72455d9770e2dbe4eb5b7cf745c3db98ea212722100c0e9558e1",
+    "shell": "a4b3c6a5e7db108f53263a1c973f5fb23a2e67e6b2063855852e685d30c23c68",
+    "tray": "dbf7acddc765a292fa98d0e2ce02d5e32d4f71bda96de08dea440876e0c1f1a7"
+  },
+  "runtime": {
+    "manifestHash": "ea287756e040f22b7090aac2c4a1cc2d55e354e6aab835019c3512202e30e745",
+    "pythonVersion": "3.12.13",
+    "build123dVersion": "0.11.1",
+    "ocpVersion": "7.9.3.1.1",
+    "cadpyHash": "1e0d1518103777826092efea2a507339e174298dcd72aad76be81a2d49edbbab"
+  },
+  "artifacts": [
+    {
+      "path": "manufacturing/cute_tissue_box/releases/export-108940a7e06bdb15a48ab03194022a72/model.step",
+      "role": "model/step",
+      "sha256": "3e6968d42967d2e3b8aec3cb31b14c29e53da36a0b26af065f20a4572c8dccbf",
+      "sizeBytes": 3107575
+    }
+  ],
+  "authority": {
+    "version": 1,
+    "algorithm": "hmac-sha256",
+    "keyId": "62379abf0043d16cca151216aad0c501",
+    "projectId": "a31bf7f7-7163-4148-9f76-0a00b4fcf218",
+    "receiptPath": "manufacturing/cute_tissue_box/releases/export-108940a7e06bdb15a48ab03194022a72/receipt.json",
+    "payloadSha256": "8b40fd1c605fe5ed0739faa69783f1c086cceca27c47687b20ce596d6012ac0c",
+    "mac": "0a0a46fb6e0180ee24e618786429c898a5f63a241b941328bfd9ae9312ed5f6a"
+  },
+  "status": "draft"
+}

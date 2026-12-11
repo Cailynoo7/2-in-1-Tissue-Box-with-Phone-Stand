@@ -1,0 +1,13 @@
+{
+  "formatVersion": 4,
+  "name": "多功能可爱纸巾盒",
+  "title": "2-in-1 Tissue Box with Phone Stand",
+  "summary": "A 2-in-1 tissue box that holds tissues and doubles as a phone stand, with two front feet designed to support your phone.",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "QY G"
+    }
+  ],
+  "artifacts": "rebuild"
+}

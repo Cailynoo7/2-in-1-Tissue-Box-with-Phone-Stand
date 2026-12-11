@@ -13,14 +13,6 @@
       "material": "PLA"
     },
     {
-      "id": "top_ball",
-      "role": "top_accent",
-      "name": "浅粉色独立顶部球（直径19.5 mm）",
-      "quantity": 1,
-      "kind": "printed_part",
-      "material": "PLA"
-    },
-    {
       "id": "tray",
       "role": "tissue_tray",
       "name": "浅粉色纸巾底托",
@@ -55,16 +47,23 @@
     {
       "id": "legs",
       "role": "phone_support",
-      "name": "可旋转短腿和椭圆鞋",
+      "name": "可旋转短腿和胶囊形鞋",
       "quantity": 2,
       "kind": "printed_part",
       "material": "PLA"
+    },
+    {
+      "id": "leg_clips",
+      "role": "leg_axial_retainer",
+      "name": "鞋腿转轴开口卡环",
+      "quantity": 2,
+      "kind": "printed_part",
+      "material": "PETG"
     }
   ],
   "notes": [
     "纯机械产品，无电子板及电气采购件。",
     "旋转接合与手机承托能力需实体样件验证。",
-    "表情细字及 OH! 气泡建议贴纸或喷印。",
-    "顶部球与上盖曲面贴合，样件可用适合 PLA 的胶固定，粘接强度待实体验证。"
+    "表情细字及 OH! 气泡建议贴纸或喷印。"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "units": "mm",
-  "coordinateFrame": "replicator-world-z-up",
+  "coordinateFrame": "makit-world-z-up",
   "targets": [
     {
       "id": "shell",
@@ -12,7 +12,7 @@
           "target": "shell",
           "order": 0,
           "path": "design/cute_tissue_box/source/parts/shell/000-shell.py",
-          "sha256": "94f5fb0aa12c7f05eaf8a3111e7fcddc4fe4cbd4e32afb7a8728d3e807fd13e8"
+          "sha256": "92389aceffe92fa75360815840225c6d7a638688f1ea19963bae7138555ae2cb"
         }
       ],
       "dependencies": []
@@ -207,34 +207,7 @@
       "label": "Cream shell",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "82bf82e47b4b82ddd741b99e8ae8e6e1d2ec7b2e759105b294dbb3463752a29c",
-      "transform": {
-        "positionMm": [
-          0,
-          0,
-          0
-        ],
-        "rotationDeg": [
-          0,
-          0,
-          0
-        ],
-        "rotationOrder": "XYZ",
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "datums": []
-    },
-    {
-      "id": "top_ball",
-      "target": "shell",
-      "label": "Top accent ball",
-      "material": "pla",
-      "kind": "generated",
-      "shapeHash": "4a37e9ee078530470ebfa1e763ebb24f78b18749b1c5336179817f3dc821dffd",
+      "shapeHash": "a4b3c6a5e7db108f53263a1c973f5fb23a2e67e6b2063855852e685d30c23c68",
       "transform": {
         "positionMm": [
           0,
@@ -261,7 +234,7 @@
       "label": "Pink tray",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "3d29f9c2c2694d1b44a85027aef3422365af5b44e14a7e0fc2c7b6e1185022fc",
+      "shapeHash": "dbf7acddc765a292fa98d0e2ce02d5e32d4f71bda96de08dea440876e0c1f1a7",
       "transform": {
         "positionMm": [
           0,
@@ -288,7 +261,7 @@
       "label": "Left curved arm",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "c946ba753d37d9aa8f260033177f0ea3711aee35a34791c0e2bb26eb94081fef",
+      "shapeHash": "d6254d7c103956cf6675dd865e27396a86886d2e3647d753200ee8d0bf972e94",
       "transform": {
         "positionMm": [
           0,
@@ -315,7 +288,7 @@
       "label": "Left pink hand",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "51367e6574415b2a366feaf0677b28780db77717c6e280b3328c999c15962560",
+      "shapeHash": "297da8e245a23807099611fac9cc0c15580e99af8b16f15665118eab3d7b1436",
       "transform": {
         "positionMm": [
           0,
@@ -342,7 +315,7 @@
       "label": "Right curved arm",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "ceaad95650beb65702997e8e27bbb29538e8ac007b1148f6447aae3aff463102",
+      "shapeHash": "56e855a55c885cdf7a2d447bba71b13e303fcc0868c498f7e72862b22b4ab64e",
       "transform": {
         "positionMm": [
           0,
@@ -369,7 +342,7 @@
       "label": "Right pink hand",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "3d5dbb6d607ced0d883dc3a53c6fd55a947f77be2477b98ce5c14d6306da8ff5",
+      "shapeHash": "9093333c1c7891fe5a0ab5545dae1c8a154e474ccdfe7d7e56be09334946ad9f",
       "transform": {
         "positionMm": [
           0,
@@ -396,7 +369,7 @@
       "label": "Left integrated phone shoe",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "66c4c9bd7e65c15d875e8979da2d47dc16e1c03174ec42e01d6deb654c1ab622",
+      "shapeHash": "9668d7019a35462c3d05a77e458d20a35e5da1b17665cf96642024d7f31b8fd3",
       "transform": {
         "positionMm": [
           0,
@@ -423,7 +396,7 @@
       "label": "Right integrated phone shoe",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "c1239eef7e01727a0ebdff64367471673bbcddd97dbb564bb02add51108d6680",
+      "shapeHash": "a053e8e0f7634bbf972924f2e8619d81d4db8825e161b4060f529e568e7a748e",
       "transform": {
         "positionMm": [
           0,
@@ -450,7 +423,7 @@
       "label": "Eyes smile and blush",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "bb4299dc05935cbd6b2c40843cd4dd36c106f223f5a81d5f5a748cba03486367",
+      "shapeHash": "8662f97c678b2fc7c4de4b0e977f0177149cf4da7d309d409dcdacbec76f34e4",
       "transform": {
         "positionMm": [
           0,
@@ -477,7 +450,7 @@
       "label": "Pink cheeks",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "dc4abb01c4de2d4167139902d0b0a4e8808f0bb9f31838fc3317c6e249779083",
+      "shapeHash": "9569a0d1e17269b33931f87f98a5392f29c9e04ca89f7a0223b8565cf44f7241",
       "transform": {
         "positionMm": [
           0,
@@ -504,7 +477,7 @@
       "label": "Cheek slashes",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "a14096c4844ef3f3203c074296b3e95fc6c8e2f3f2c781d7116caea00dc85992",
+      "shapeHash": "0612ae34f0e83fc8dcf1f47a1798f630ef949be15f568ab818b304e501472187",
       "transform": {
         "positionMm": [
           0,
@@ -531,7 +504,7 @@
       "label": "Eye highlights",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "9c794149152543c86d5e414d19b37d2b158bb9b1e71bd6f1997577fa72cf7715",
+      "shapeHash": "705bd870ae6e86046d2b9479c9436375b0f7b8d61f2de621a7ab863a253d7a55",
       "transform": {
         "positionMm": [
           0,
@@ -558,7 +531,7 @@
       "label": "OH bubble",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "b24c3e791a698571bdaefa9cda440a0cb2e0d6830078436923c70114c26a9f25",
+      "shapeHash": "00a0ad227ae98a5ea53d25b7adb82d555535c471ad560e18b79aa4842654bb02",
       "transform": {
         "positionMm": [
           0,
@@ -585,7 +558,7 @@
       "label": "OH lettering",
       "material": "pla",
       "kind": "generated",
-      "shapeHash": "a5ee34bd2d9db9ae0855bbedfd666fd54dc53316038c962e09f13d532be6d4cb",
+      "shapeHash": "7efb4d4c4372ba0230ff2070b9314bc1414011aa0b2de6c388b22895267c66b5",
       "transform": {
         "positionMm": [
           0,
@@ -612,7 +585,7 @@
       "label": "left retaining clip",
       "material": "petg",
       "kind": "generated",
-      "shapeHash": "0b1706302f13d672b5bc2c1d112011be3bda761343d5dbb3dc812adf5cab7794",
+      "shapeHash": "273b69b87163b10461a29d85a12fe3afbf549b2cabf37064abc9a8e17bf59d1d",
       "transform": {
         "positionMm": [
           0,
@@ -639,7 +612,7 @@
       "label": "right retaining clip",
       "material": "petg",
       "kind": "generated",
-      "shapeHash": "a5d6a985b6cdc875804252657999c0543dbf4a6ae0f11e863a7df18c6ed552cf",
+      "shapeHash": "d185f7e8ceb80ba230c4f01b45c32e33acb9154b59403890e70885cd1b0b148c",
       "transform": {
         "positionMm": [
           0,
@@ -666,7 +639,7 @@
       "label": "left leg retaining clip",
       "material": "petg",
       "kind": "generated",
-      "shapeHash": "0494511840bc02cd916b163747370c5e35496bd543f5115efce8ae789177f29b",
+      "shapeHash": "edf76ac0d5fa8994751730d222334f87281dadebae9dd6c988285b5302f70df3",
       "transform": {
         "positionMm": [
           0,
@@ -693,7 +666,7 @@
       "label": "right leg retaining clip",
       "material": "petg",
       "kind": "generated",
-      "shapeHash": "43ae1e5506751c4769b23690f45dee3957607296f4b21d8664bfd6aacac1299c",
+      "shapeHash": "9acd66381c4c72455d9770e2dbe4eb5b7cf745c3db98ea212722100c0e9558e1",
       "transform": {
         "positionMm": [
           0,
@@ -717,7 +690,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-10-13T05:24:45.567Z",
+  "updatedAt": "2026-12-11T08:39:47.335Z",
   "parameters": {
     "shell": {
       "shell_width": 170,
@@ -733,12 +706,8 @@
       "slot_y": 0,
       "arm_socket_diameter": 7,
       "arm_socket_z": 54,
-      "top_ball_diameter": 19.5,
-      "top_ball_x": 52,
-      "top_ball_y": -19,
       "arm_bearing_diameter": 14,
-      "arm_bearing_depth": 2.4,
-      "top_ball_center_z": 101.5
+      "arm_bearing_depth": 2.4
     },
     "tray": {
       "tray_width": 170,

@@ -1,8 +1,9 @@
 {
   "requirements": {
     "product_class": {"value": "mechanical tissue box and phone stand", "source": "user"},
-    "reference_style": {"value": "four supplied images; rounded cream shell, shallow colored tray, cute face, curved rotating side arms with ball hands, rotating front legs with oval shoes", "source": "user"},
-    "body_envelope_mm": {"value": {"width": 170, "depth": 105, "height_including_top_ball": 111.25}, "source": "default"},
+    "reference_style": {"value": "supplied images and later user refinements; rounded cream shell, pink tray, cute face, 90-degree curved rotating side arms with ball hands, rotating front legs with full capsule shoes", "source": "user"},
+    "body_envelope_mm": {"value": {"width": 170, "depth": 105, "height": 95}, "source": "default"},
+    "top_accent": {"value": "none; leave the rounded roof clear around the dispensing slot", "source": "user"},
     "tissue_access": {"value": "removable top shell with top dispensing slot", "source": "user"},
     "rotating_arms": {"value": 2, "source": "user"},
     "arm_function": {"value": "hold lightweight key rings", "source": "user"},
